@@ -6,3 +6,6 @@ Um aplicativo React é feito de vários componentes, cada um responsável por re
 # Node.Js
 Node.js é um ambiente de tempo de execução de cross-platform e open-source para a execução de código JavaScript fora de um navegador.
 NodeJS não é uma estrutura e não é uma linguagem de programação Freqüentemente, usamos Node.js para construir serviços de back-end como APIs como Web App ou Mobile App.
+
+# Visual Studio Code 
+O Visual Studio Code é um editor de codificação gratuito é usado para codificar em qualquer linguagem de programação, sem trocar de editores. O Visual Studio Code tem suporte para muitas linguagens, incluindo Python, Java, C, JavaScript e muito mais.
