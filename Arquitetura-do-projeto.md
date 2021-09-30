@@ -10,5 +10,5 @@ Uma View é a parte do aplicativo que representa a apresentação dos dados. As 
 ### Controller
 O Controller é a parte do aplicativo que lida com a interação do usuário. O Controller interpreta as entradas do mouse e do teclado do usuário, informando o modelo e a visualização a serem alterados conforme apropriado. Um controlador envia comandos ao modelo para atualizar seu estado (por exemplo, salvando um documento específico). O controlador também envia comandos para sua view associada para alterar a apresentação da view.
 
-Model
+### Model
 O componente do Model armazena dados e sua lógica relacionada. Ele representa os dados que estão sendo transferidos entre os componentes do controlador ou qualquer outra lógica de negócios relacionada. Por exemplo, um objeto Controller recuperará as informações do cliente do banco de dados. Ele manipula os dados e os envia de volta ao banco de dados ou os usa para renderizar os mesmos dados.
