@@ -12,3 +12,8 @@ O Controller é a parte do aplicativo que lida com a interação do usuário. O 
 
 ### Model
 O componente do Model armazena dados e sua lógica relacionada. Ele representa os dados que estão sendo transferidos entre os componentes do controlador ou qualquer outra lógica de negócios relacionada. Por exemplo, um objeto Controller recuperará as informações do cliente do banco de dados. Ele manipula os dados e os envia de volta ao banco de dados ou os usa para renderizar os mesmos dados.
+
+##Diagrama de implantação
+Diagrama de implantação do AnimL:
+O dispositivo cliente acessando atrávez de interface web  se comunicará com a aplicação servidor REST API que por sua vez utiliza de dados recebidos do banco de dados como base para suas funcionalidade, estabelencendo uma cooperação entre esses três agentes.
+
