@@ -1,1 +1,11 @@
-oi
+# Visão Geral
+
+# Camada de Visualização
+
+# Camada de Comunicação
+
+
+# Padrões de Projeto
+A interface que os componentes da camada de Visualização esperam receber nem sempre corresponde às interfaces retornadas pela camada da Lógica. Pode haver, por exemplo, informação que é desnecessária para determinado componente ou um tipo de dado que é definido de forma diferente dentro do componente por questões de legibilidade ou prevenção de confusão com outros tipos de dados. Por tal razão, foi escolhido o padrão estrutural Adapter.
+
+Além disso, um padrão que é utilizado em praticamente todos os componentes da camada de Visualização é o padrão comportamental State, que serve para alterar o comportamento da interface conforme as mudanças iniciadas pelo usuário ou por outras camadas. Esse padrão é implementado nativamente pelo framework React.
