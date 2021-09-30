@@ -2,6 +2,10 @@
 
 # Camada de Visualização
 ![](https://i.ibb.co/tBj9CJS/Screenshot-3.png)
+A camada de Visualização é subdivida em 2 módulos: Navegação, Contas. Todos esses módulos ficam contidos dentro de uma Visualização Principal, que acompanha o usuário para onde ele for na aplicação.
+
+
+
 # Camada de Comunicação
 
 
