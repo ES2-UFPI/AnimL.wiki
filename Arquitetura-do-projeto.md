@@ -3,3 +3,9 @@ A estrutura Model-View-Controller (MVC) é um padrão arquitetônico que separa 
 
 ### Aqui está a arquitetura detalhada da estrutura MVC:
 ![App Screenshot](https://cdn.guru99.com/images/1/122118_0445_MVCTutorial1.png)
+
+View
+Uma View é a parte do aplicativo que representa a apresentação dos dados. As Views são criadas pelos dados coletados dos dados do modelo. Uma View solicita que o modelo forneça informações para que reenvie a apresentação de saída ao usuário. A View também representa os dados de gráficos, diagramas e tabelas. Por exemplo, qualquer View do cliente incluirá todos os componentes da IU, como caixas de texto, menus suspensos, etc.
+
+Controller
+O Controller é a parte do aplicativo que lida com a interação do usuário. O Controller interpreta as entradas do mouse e do teclado do usuário, informando o modelo e a visualização a serem alterados conforme apropriado. Um controlador envia comandos ao modelo para atualizar seu estado (por exemplo, salvando um documento específico). O controlador também envia comandos para sua view associada para alterar a apresentação da view.
