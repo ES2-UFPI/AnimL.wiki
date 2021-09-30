@@ -15,5 +15,6 @@ O componente do Model armazena dados e sua lógica relacionada. Ele representa o
 
 ## Diagrama de implantação
 Diagrama de implantação do AnimL:
+![App Screenshot](https://i.ibb.co/sCH4qxM/Screenshot-2021-09-29-22-11-00.png)
 O dispositivo cliente acessando atrávez de interface web  se comunicará com a aplicação servidor REST API que por sua vez utiliza de dados recebidos do banco de dados como base para suas funcionalidade, estabelencendo uma cooperação entre esses três agentes.
 
