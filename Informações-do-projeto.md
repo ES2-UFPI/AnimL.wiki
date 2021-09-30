@@ -1,7 +1,7 @@
 # Visão Geral
 
 # Camada de Visualização
-![](https://pt.scribd.com/document/339942577/Algoritmos-Gulosos-pdf)
+![](https://i.ibb.co/tBj9CJS/Screenshot-3.png)
 # Camada de Comunicação
 
 
