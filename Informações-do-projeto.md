@@ -1,7 +1,7 @@
 # Visão Geral
 
 # Camada de Visualização
-![](https://ibb.co/K64JyrY)
+![image](https://ibb.co/K64JyrY)
 # Camada de Comunicação
 
 
