@@ -17,7 +17,7 @@ A camada de dados esta dividida de forma similar à da camada Lógica, toda a co
 
 # Detalhes de Implementação
 
-AQUI ERA PRA SER OS DIAGRAMA
+AQUI ERA PRA SER OS DIAGRAMA !!!!!!
 
 # Tecnologia Trabalhada
 Tendo em vista que o projeto se trata de uma aplicação web, a linguagem escolhida para ser utilizada é JavaScript. A estrutura das páginas segue o padrão HTML e suas estilizações são definidas usando CSS.
