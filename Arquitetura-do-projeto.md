@@ -1,17 +1,14 @@
-## MVC
-A estrutura Model-View-Controller (MVC) é um padrão arquitetônico que separa um aplicativo em três componentes lógicos principais: Model, View e Controller. Daí a abreviatura MVC. Cada componente de arquitetura é construído para lidar com aspectos específicos de desenvolvimento de um aplicativo. O MVC separa a lógica de negócios e a camada de apresentação uma da outra. Era tradicionalmente usado para interfaces gráficas de usuário (GUIs) de desktop. Hoje em dia, a arquitetura MVC em tecnologia da web se tornou popular para projetar aplicativos da web, bem como aplicativos móveis.
+## Visão Geral
+O sistema do AnmL segue o padrão arquitetural em camadas. Nesse casos, três camadas foram adotadas: Visualização, Lógica e Dados.
 
-### Aqui está a arquitetura detalhada da estrutura MVC:
-![App Screenshot](https://cdn.guru99.com/images/1/122118_0445_MVCTutorial1.png)
+A camada de Visualização representa a interface com que o cliente da aplicação interagirá. Ela é responsável por exibir os dados da aplicação de forma inteligível e intuitiva pelo cliente, além de receber os eventos acionados por esse e tratá-los adequadamente (geralmente, chamando uma outra entidade, mas também é possível que os eventos alterem apenas a visualização e não os dados).
 
-### View
-Uma View é a parte do aplicativo que representa a apresentação dos dados. As Views são criadas pelos dados coletados dos dados do modelo. Uma View solicita que o modelo forneça informações para que reenvie a apresentação de saída ao usuário. A View também representa os dados de gráficos, diagramas e tabelas. Por exemplo, qualquer View do cliente incluirá todos os componentes da IU, como caixas de texto, menus suspensos, etc.
+A camada da Lógica é responsável por implementar as regras da aplicação e verificar a validade ou invalidade das ações que os usuários tentam tomar. 
 
-### Controller
-O Controller é a parte do aplicativo que lida com a interação do usuário. O Controller interpreta as entradas do mouse e do teclado do usuário, informando o modelo e a visualização a serem alterados conforme apropriado. Um controlador envia comandos ao modelo para atualizar seu estado (por exemplo, salvando um documento específico). O controlador também envia comandos para sua view associada para alterar a apresentação da view.
+A camada de Dados interage com o banco de dados da aplicação diretamente. Ela pode ler, alterar ou deletar os dados da aplicação.
 
-### Model
-O componente do Model armazena dados e sua lógica relacionada. Ele representa os dados que estão sendo transferidos entre os componentes do controlador ou qualquer outra lógica de negócios relacionada. Por exemplo, um objeto Controller recuperará as informações do cliente do banco de dados. Ele manipula os dados e os envia de volta ao banco de dados ou os usa para renderizar os mesmos dados.
+A comunicação entre as três camadas deverá se dar apenas nas direções indicadadas pelo diagrama. Isto é, a camada de Visualização não pode interagir com a camada de Dados diretamente, é sempre necessária a intervenção da camada Lógica. A razão disso se dá pelo fato de que, por descuido ou até por malícia, um cliente pode tentar alterar os dados da aplicação de forma que as regras desta sejam violadas; assim, a camada Lógica deve primeiro verificar a validade de uma determinada operação antes de passá-la para a camada de Dados.
+
 
 ## Diagrama de implantação
 Diagrama de implantação do AnimL:
