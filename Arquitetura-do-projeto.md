@@ -5,3 +5,13 @@ A camada de Visualização representa a interface com que o cliente da aplicaç�
 
 A comunicação entre as três camadas deverá se dar apenas por meio das regas estabelecidas, como por exemplo, a camada de interface se comunica com a camada de dados por meio da camada logica.Sendo assim, a camada de interface n se comunica diretamente com a camada de dados e vice versa.
 
+# Camadas
+## Camada de Logica
+A camada Lógica correspondem às principais classes de dados do produto. Cada um deles é responsável pela lógica relacionada àquela classe específica. Eles todos fazem parte de uma estrutura Lógica maior, que é responsável por, então, distribuir suas verificações e operações aos módulos adequados e, então, comunicar-se com a camada de Visualização ou a camada de Dados ou receber os resultados dos módulos.
+
+## Camada de Interface
+A camada de interface é subdividida nas partes Página Inicial, Filtragem e busca, Notificações e Mensagens. Essas partes não necessariamente são separadas umas das outras: elas foram assim divididas porque lidam, cada uma, com conceitos particulares que merecem uma especialização maior. As partes também podem incluir mais de um componente ou página (relacionados entre si). A parte 'Filtragem e busca' lida com a navegação pela categoria de produtos, aplicação de filtros e a busca por um produto específico pelo usuário. As partes de Notificação e Mensagem não constituiem páginas completas, mas apenas abas onde o usuário pode ver suas notificações e interagir com outros usuários por meio de mensagens, respectivamente.
+
+## Camada de Dados
+A camada de dados esta dividida de forma similar à da camada Lógica, toda a comunicação com este pelo front-end da aplicação ocorrerá por meio de uma única interface.
+
