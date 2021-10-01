@@ -6,7 +6,7 @@ Normalmente é usada pra montar sua página, onde encontramos vários componente
 
 ![](https://i.ibb.co/tBj9CJS/Screenshot-3.png)
 Este é o cerne do nosso aplicativo.
-A camada de Visualização é subdivida em 2 módulos: Navegação, Contas. Todos esses módulos ficam contidos dentro de uma Visualização Principal, que acompanha o usuário para onde ele for na aplicação.
+A camada de Visualização é subdivida em 2 módulos: Navegação, Contas. Todos esses módulos ficam contidos dentro de uma Visualização Principal, que acompanha o usuário para onde ele for na aplicação. Cada página terá um diretório de “componentes”. Isso conterá todos os componentes exigidos apenas por esta página.
 
 
 
