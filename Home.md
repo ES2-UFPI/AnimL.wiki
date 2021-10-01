@@ -1,5 +1,9 @@
 Bem-vindo(a) à Wiki do projeto AnimL: Uma aplicação que busca fornecer um ambiente para os usuários encontrarem, compartilharem e discutirem sobre seus animes preferidos.
-
+## Participantes
+- [Gabriel Soares Cardoso Neto](https://github.com/gabrielscn)
+- [Epaminondas](https://github.com/gabrielscn)
+- [Fernando](https://github.com/gabrielscn)
+- [Joao](https://github.com/gabrielscn)
 # Documentos 
 * [Especificação de Requisitos de Software (ERSw)](https://docs.google.com/document/d/1QO9VLwSoiWCjr4ANYRr5_lM8m-ZojY_PUns5MhIo65Y/edit?usp=sharing)
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1iLarIhYWt5Dc-x8mSjCjwWztCzHVLmnKwXsP7bfnbHs/edit?usp=sharing)
