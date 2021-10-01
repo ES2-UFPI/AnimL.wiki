@@ -1,7 +1,11 @@
 # Visão Geral
 
+![](https://miro.medium.com/max/700/0*wwuz-mU0KY4vsjLo)
 # Camada de Visualização
+Normalmente é usada pra montar sua página, onde encontramos vários componentes, manipulação de estado, eventos e requests.
+
 ![](https://i.ibb.co/tBj9CJS/Screenshot-3.png)
+
 A camada de Visualização é subdivida em 2 módulos: Navegação, Contas. Todos esses módulos ficam contidos dentro de uma Visualização Principal, que acompanha o usuário para onde ele for na aplicação.
 
 
