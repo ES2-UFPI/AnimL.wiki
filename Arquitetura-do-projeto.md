@@ -15,3 +15,4 @@ A camada de interface é subdividida nas partes Página Inicial, Filtragem e bus
 ## Camada de Dados
 A camada de dados esta dividida de forma similar à da camada Lógica, toda a comunicação com este pelo front-end da aplicação ocorrerá por meio de uma única interface.
 
+# Detalhes de Implementacao
