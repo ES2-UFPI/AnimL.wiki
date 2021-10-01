@@ -1,4 +1,4 @@
-# Visão Geral
+# Detalhamento dos Módulos
 
 ![](https://miro.medium.com/max/700/0*wwuz-mU0KY4vsjLo)
 # Camada de Visualização
