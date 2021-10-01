@@ -9,4 +9,4 @@ Bem-vindo(a) à Wiki do projeto AnimL: Uma aplicação que busca fornecer um amb
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1iLarIhYWt5Dc-x8mSjCjwWztCzHVLmnKwXsP7bfnbHs/edit?usp=sharing)
 
 
-# Tutoriais
+
