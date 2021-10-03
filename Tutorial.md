@@ -26,3 +26,19 @@ const App = () => {
 
 export default App:
 ```
+Abra o arquivo index.js da pasta src e escreva o seguinte código.
+```
+import React from 'react';
+import ReactDOM from 'react-dom';
+import App from './App';
+ReactDOM.render(
+  <App />,
+  document.getElementById('root')
+);
+```
+
+Para visualizar o que está sendo feito é preciso usar o seguinte comando:
+
+```
+npm start
+```
