@@ -4,15 +4,16 @@
 
 
 # React
-React é uma biblioteca do JavaScript que vai permitir você modularizar suas aplicações
-### Para criar um app use o comando:
+React é uma biblioteca JavaScript declarativa, eficiente e flexível para construir interfaces de usuário. Ele permite que você componha interfaces de usuário complexas a partir de pedaços pequenos e isolados de código chamados de “componentes”.
+
+###  Para criar uma nova aplicação React usando o create-react-app, basta executar o seguinte comando:
 
 ```javascript
 npx create-react-app <nome_da_aplicacao>
 ```
-
-Fazendo o meu primeiro hello world.
-
+![React](https://camo.githubusercontent.com/64f18630a6e1477bcef9764b4003a9b7e8177f2e23ac5ac79d00900ecf364bbf/68747470733a2f2f692e696d6775722e636f6d2f6156687071626a2e706e67)
+Esses são todos os arquivos gerados.
+para fazer o famoso Hello World abra o arquivo App.js que fica dentro de src (localizada na raiz da aplicação). Vamos trocar todo o conteúdo do arquivo com o seguinte código:
 ```
 const App = () => {
     return(
