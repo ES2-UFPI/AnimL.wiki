@@ -12,8 +12,11 @@ React é uma biblioteca JavaScript declarativa, eficiente e flexível para const
 npx create-react-app <nome_da_aplicacao>
 ```
 ![React](https://camo.githubusercontent.com/64f18630a6e1477bcef9764b4003a9b7e8177f2e23ac5ac79d00900ecf364bbf/68747470733a2f2f692e696d6775722e636f6d2f6156687071626a2e706e67)
-Esses são todos os arquivos gerados.
-para fazer o famoso Hello World abra o arquivo App.js que fica dentro de src (localizada na raiz da aplicação). Vamos trocar todo o conteúdo do arquivo com o seguinte código:
+
+Esses são todos os arquivos gerados, na pasta public terá alguns arquivos padrões você pode apaga-los deixando somente o arquivo index.html. Já na pasta src você precisará somente dos arquivos App.js e index.js.
+
+Agora podemos fazer o famoso Hello World abra o arquivo App.js que fica dentro de src (localizada na raiz da aplicação). Vamos trocar todo o conteúdo do arquivo com o seguinte código:
+
 ```
 const App = () => {
     return(
