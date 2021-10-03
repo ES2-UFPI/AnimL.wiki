@@ -89,17 +89,26 @@ Outra coisa importante em react são os hooks. Os Hooks nos ajudam a organizar a
 Para criarmos um exemplos iremos criar um novo componente, então crie um componente 'Card' da mesma forma que foi feito o ultimo e dentro do arquivo coloque o seguinte código:
 
 ```
+import { useState } from 'react';
 const Card = () => {
     
+    const [valor, setValor] = useState(0)
+    
+    function Adicionar (){
+        setValor(valor + 1)
+    }
+    function Remover (){
+        setValor(valor - 1)
+    }
     return(
         <div className="card">
             <div>
                 Meu primeiro card
             </div>
             <div>
-                <button>Adicionar</button>
-                <button>Remover</button>
-                <p>0</p>
+                <button onClick={Adicionar}>Adicionar</button>
+                <button onClick={Remover}>Remover</button>
+                <p>{valor}</p>
             </div>
         </div>
     )
@@ -107,5 +116,5 @@ const Card = () => {
  
 export default Card;
 ```
-
+Observe como ocorre o uso do state primeiro é necessário fazer o import da função em seguida inicia-la. A minha função 'Adicionar' chama a 'setValor' do state que recebe o valor inicial e adiciona mais um.
 
