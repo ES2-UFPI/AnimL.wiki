@@ -84,3 +84,5 @@ const App = () => {
 export default App;
 ```
 Veja que para usar o componente foi necessário fazer o 'import Item from './components/item';' e chamar o item '<Item> Item </Item>', veja também como foi passada a propriedade para o component 'Item', em seguida olhe as alterações no navegador.
+
+Outra coisa importante em react são os hooks
