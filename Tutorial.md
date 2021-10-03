@@ -85,4 +85,27 @@ export default App;
 ```
 Veja que para usar o componente foi necessário fazer o 'import Item from './components/item';' e chamar o item '<Item> Item </Item>', veja também como foi passada a propriedade para o component 'Item', em seguida olhe as alterações no navegador.
 
-Outra coisa importante em react são os hooks
+Outra coisa importante em react são os hooks. Os Hooks nos ajudam a organizar a lógica que será usada em um componente. Podemos até criar nossos próprios Hooks para reutilizar a lógica em vários componentes.
+Para criarmos um exemplos iremos criar um novo componente, então crie um componente 'Card' da mesma forma que foi feito o ultimo e dentro do arquivo coloque o seguinte código:
+
+```
+const Card = () => {
+    
+    return(
+        <div className="card">
+            <div>
+                Meu primeiro card
+            </div>
+            <div>
+                <button>Adicionar</button>
+                <button>Remover</button>
+                <p>0</p>
+            </div>
+        </div>
+    )
+}
+ 
+export default Card;
+```
+
+
