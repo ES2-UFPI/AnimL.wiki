@@ -15,7 +15,7 @@ Esses são todos os arquivos gerados, na pasta public terá alguns arquivos padr
 
 Agora podemos fazer o famoso Hello World abra o arquivo App.js que fica dentro de src (localizada na raiz da aplicação). Vamos trocar todo o conteúdo do arquivo com o seguinte código:
 
-```
+~~~
 const App = () => {
     return(
         <h1> Hello world </h1>
@@ -23,7 +23,7 @@ const App = () => {
 }
 
 export default App:
-```
+~~~
 Abra o arquivo index.js da pasta src e escreva o seguinte código.
 ```
 import React from 'react';
