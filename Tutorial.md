@@ -1,6 +1,4 @@
 #  Preparando o ambiente
-- [sla](https://github.com/gabrielscn)
-
 
 
 # React
@@ -42,3 +40,47 @@ Para visualizar o que está sendo feito é preciso usar o seguinte comando:
 ```
 npm start
 ```
+Veja no seu navegador que a pagina já foi carregada na porta 3000, e com o live reloading do react qualquer alteração que você fizer será refletida imediatamente.
+
+![Hello](https://res.cloudinary.com/mahenrique94/image/upload/v1549719560/hello-world-com-react_cjt2hd.png)
+
+Agora você poderá criar componentes personalizados no React. Os componentes são peças independentes de funcionalidade que você pode reutilizar em sua aplicação, sendo os blocos de construção de todas as aplicações do React.
+
+O arquivo App.js é um componente, mas vamos criar outro para exemplificar. Crie uma pasta components em src depois crie outra pasta com o nome de item e dentro dela crie um arquivo index.js e coloque o código a seguir.
+```
+const Item = ({children}) => {
+    return(
+      <>
+        <a href="/" className="item"> {children} </a>
+      </>
+    )
+}
+export default Item;
+```
+O 'children' é uma forma de passarmos uma propriedade para um outro componente. Escreva o seguinte código em App.js.
+
+```
+import Item from './components/item';
+ 
+const App = () => {
+  return(
+    <>
+        <h1> Minha primeira aplicação em react </h1>
+        <ul>
+         <Item>
+            Item 1
+         </Item>
+         <Item>
+            Item 2
+         </Item>
+         <Item>
+             Item 3
+         </Item>
+        </ul>
+    </>
+  )
+}
+ 
+export default App;
+```
+Veja que para usar o componente foi necessário fazer o 'import Item from './components/item';' e chamar o item '<Item> Item </Item>', veja também como foi passada a propriedade para o component 'Item', em seguida olhe as alterações no navegador.
