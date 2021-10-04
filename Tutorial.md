@@ -443,5 +443,3 @@ async function getAnime(query) {
   }
 }
 ```
-
-É ... basicamente isso. Agora você sabe como obter dados de seu anime favorito com apenas algumas linhas de código.
