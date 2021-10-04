@@ -245,3 +245,208 @@ Para executar o teste, usar o seguinte comando:
 npm test
 ```
 
+# Como buscar dados da API Anilist (GraphQL)
+
+GraphQL é uma linguagem de consulta para suas APIs que é fundamentalmente diferente das APIs RESTful. No GQL, fazemos uma pós-solicitação à nossa API, em vez de fazer solicitações diferentes para terminais diferentes.
+
+Para buscar dados diferentes, podemos apenas fazer uma solicitação de postagem a um único endpoint para a API, especificando quais dados precisamos na consulta que passamos.
+
+```
+https://graphql.anilist.co
+
+```
+
+Como este será um tutorial muito simples, estarei apenas buscando uma pequena quantidade de dados da API, mas você pode adicionar a isso e escalar se quiser em seu projeto.
+
+
+
+Vamos primeiro instalar o axios e instanciá-lo em nosso código. 
+
+```
+const axios = require("axios");
+
+```
+
+Agora vamos começar a construir nossa consulta onde especificamos quais dados e quantos dados queremos.
+
+```
+const query = `
+        query ($page: Int, $perPage: Int, $search: String) {
+  Page(page: $page, perPage: $perPage) {
+    pageInfo {
+      total
+      perPage
+    }
+    media(search: $search, type: ANIME, sort: FAVOURITES_DESC) {
+      id
+      title {
+        romaji
+        english
+        native
+      }
+      type
+      genres
+    }
+  }
+}
+`;
+
+```
+
+Agora vamos decompô-lo. ```query``` é o início de nossa consulta em que temos que inicializar as variáveis que queremos usar. Por padrão, a API retorna um único objeto de resultado, portanto, se quisermos vários resultados, temos que envolver nossa consulta de ```media``` em uma consulta de ```Page```. A consulta de página também fornece o campo ```pageInfo```, que fornece informações sobre a página atual e a contagem total de resultados.
+
+A consulta da ```media``` é onde a mágica acontece. Aqui, podemos apenas passar a variável que passamos em nossa ```consulta pai``` para obter os resultados correspondentes filtrados por aquela string de pesquisa. No exemplo mostrado aqui, estou apenas buscando o id, o título, o tipo e os gêneros dos 3 principais animes com base na avaliação dos usuários e na consulta de pesquisa (no momento da escrita), mas você pode buscar diferentes tipos de dados e aplicar vários tipos de classificação . Esse é o tipo de flexibilidade que o GraphQL oferece, tornando muito mais fácil fazer chamadas de API. Você pode verificar o guia de referência do Anilist GraphQL [aqui](https://anilist.github.io/ApiV2-GraphQL-Docs/).
+
+Agora podemos passar os valores das variáveis que inicializamos em nossa consulta em um objeto de ```variáveis``` separado. Aqui, estou recebendo uma única página de resultado com apenas 3 itens.
+
+
+```
+ let variables = {
+   search: query,
+   page: 1,
+   perPage: 3,
+};
+```
+
+A parte principal do nosso código está pronta. Agora podemos combinar todos esses blocos de código com nossa chamada de api axios dentro de uma função assíncrona e estaremos CONCLUÍDOS.
+
+```
+async function getAnime(query) {
+   const query = `
+          query ($page: Int, $perPage: Int, $search: String) {
+    Page(page: $page, perPage: $perPage) {
+      pageInfo {
+        total
+        perPage
+      }
+      media(search: $search, type: ANIME, sort: FAVOURITES_DESC) {
+        id
+        title {
+          romaji
+          english
+          native
+        }
+        type
+        genres
+      }
+    }
+  }
+  `;
+   
+ let variables = {
+   search: query,
+   page: 1,
+   perPage: 3,
+};
+   
+  const headers = {
+    "Content-Type": "application/json",
+    Accept: "application/json",
+  };
+   
+  const result = await axios({
+    method: 'post',
+    query,
+    variables,
+    headers
+  }).catch((err) => console.log(err.message));
+   
+  console.log(result.data.data.Page.media); // this returns an array of the the results that corresponds to the options we passed in
+  
+  ```
+É assim que os dados do resultado ficarão se eu pesquisar por “shingeki”.
+
+```
+{
+  "data": {
+    "Page": {
+      "pageInfo": {
+        "total": 57,
+        "perPage": 5
+      },
+      "media": [
+        {
+          "id": 16498,
+          "title": {
+            "romaji": "Shingeki no Kyojin",
+            "english": "Attack on Titan",
+            "native": "進撃の巨人"
+          },
+          "type": "ANIME",
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Mystery"
+          ]
+        },
+        {
+          "id": 110277,
+          "title": {
+            "romaji": "Shingeki no Kyojin: The Final Season",
+            "english": "Attack on Titan Final Season",
+            "native": "進撃の巨人 The Final Season"
+          },
+          "type": "ANIME",
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Mystery"
+          ]
+        },
+        {
+          "id": 104578,
+          "title": {
+            "romaji": "Shingeki no Kyojin 3 Part 2",
+            "english": "Attack on Titan Season 3 Part 2",
+            "native": "進撃の巨人 3 Part.2"
+          },
+          "type": "ANIME",
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Mystery"
+          ]
+        },
+        {
+          "id": 30,
+          "title": {
+            "romaji": "Shin Seiki Evangelion",
+            "english": "Neon Genesis Evangelion",
+            "native": "新世紀エヴァンゲリオン"
+          },
+          "type": "ANIME",
+          "genres": [
+            "Action",
+            "Drama",
+            "Mecha",
+            "Mystery",
+            "Psychological",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "id": 99147,
+          "title": {
+            "romaji": "Shingeki no Kyojin 3",
+            "english": "Attack on Titan Season 3",
+            "native": "進撃の巨人 3"
+          },
+          "type": "ANIME",
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Mystery"
+          ]
+        }
+      ]
+    }
+  }
+}
+
+```
+
+É ... basicamente isso. Agora você sabe como obter dados de seu anime favorito com apenas algumas linhas de código.
