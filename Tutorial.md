@@ -81,7 +81,7 @@ Abra http://127.0.0.1:8081/ em qualquer navegador
 # React
 React é uma biblioteca JavaScript declarativa, eficiente e flexível para construir interfaces de usuário. Ele permite que você componha interfaces de usuário complexas a partir de pedaços pequenos e isolados de código chamados de “componentes”.
 
-###  Para criar uma nova aplicação React usando o create-react-app, basta executar o seguinte comando:
+Para criar uma nova aplicação React usando o create-react-app, basta executar o seguinte comando:
 
 ```javascript
 npx create-react-app <nome_da_aplicacao>
