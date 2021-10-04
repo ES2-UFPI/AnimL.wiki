@@ -126,7 +126,6 @@ Primeiro vale testar se o Node ja não esta instalado no seu computador, para ve
 
 ```
 node -v
-
 ```
 Se houver um erro voce pode instalar o Node seguindo o link a seguir:
 
@@ -139,22 +138,18 @@ Sendo assim, basta abrir o prompt de copmando e digitar:
 
 ```
 node
-
 ```
 Agora podemos escrever códigos em javascript dentro do prompt de comando. Para testarmos iremos escrever uma simples mensagem "hello World"
 
 ```
 console.log('hello world')
-
 ```
 Podemos ate fazer cálculos matemáticos simplesmente digitando:
 
 ```
 2 + 3
-
 ```
-para encerrar o node dentro do prompt de comando recomenda-se apertar "Control + C" duas vezes no teclado. Abaixo segue a versão em video deste tutorial:
-https://drive.google.com/file/d/1w-FZBr9mjRjtrYJVzAtmVPzJYMSq97Wq/view
+para encerrar o node dentro do prompt de comando recomenda-se apertar "Control + C" duas vezes no teclado. Abaixo segue a versão em video deste tutorial:[Preparando o ambiente](https://drive.google.com/file/d/1w-FZBr9mjRjtrYJVzAtmVPzJYMSq97Wq/view)
 Com isso temos o ambiente preparado para começar a trabalhar com node em nossa aplicação.
 
 
