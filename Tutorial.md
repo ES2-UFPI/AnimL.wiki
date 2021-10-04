@@ -151,13 +151,13 @@ Podemos ate fazer cálculos matemáticos simplesmente digitando:
 ```
 para encerrar o node dentro do prompt de comando recomenda-se apertar "Control + C" duas vezes no teclado. Com isso temos o ambiente preparado para começar a trabalhar com node em nossa aplicação. Abaixo segue a versão em video deste tutorial: [Preparando o ambiente](https://drive.google.com/file/d/1w-FZBr9mjRjtrYJVzAtmVPzJYMSq97Wq/view)
 
-##Simples aplicação Node.js
-### Passo 1
+## Simples aplicação Node.js
+### Passo 1 - Módulo necessário de importação
 Usamos a diretiva require para carregar o módulo http e armazenar a instância HTTP retornada em uma variável http da seguinte maneira:
 ```
 var http = require("http");
 ```
-### Passo 2
+### Passo 2 - Criar Servidor
 Usamos a instância http criada e chamamos o método http.createServer () para criar uma instância do servidor e, em seguida, ligamos na porta 8081 usando o método listen associado à instância do servidor. Passe para ele uma função com parâmetros de solicitação e resposta. Escreva a implementação de amostra para sempre retornar "Hello World".
 ```
 http.createServer(function (request, response) {
@@ -169,7 +169,9 @@ http.createServer(function (request, response) {
 console.log('Server running at http://127.0.0.1:8081/');
 ```
 O código acima é suficiente para criar um servidor HTTP que escuta, ou seja, espera por uma solicitação na porta 8081 na máquina local.
-### Passo 3
+
+### Passo 3 - Testando Request e Response
+
 Vamos colocar os passos 1 e 2 juntos em um arquivo chamado main.js e iniciar nosso servidor HTTP como mostrado abaixo:
 ```
 var http = require("http");
