@@ -253,7 +253,6 @@ Para buscar dados diferentes, podemos apenas fazer uma solicitação de postagem
 
 ```
 https://graphql.anilist.co
-
 ```
 
 Como este será um tutorial muito simples, estarei apenas buscando uma pequena quantidade de dados da API, mas você pode adicionar a isso e escalar se quiser em seu projeto.
@@ -264,7 +263,6 @@ Vamos primeiro instalar o axios e instanciá-lo em nosso código.
 
 ```
 const axios = require("axios");
-
 ```
 
 Agora vamos começar a construir nossa consulta onde especificamos quais dados e quantos dados queremos.
@@ -290,7 +288,6 @@ const query = `
   }
 }
 `;
-
 ```
 
 Agora vamos decompô-lo. ```query``` é o início de nossa consulta em que temos que inicializar as variáveis que queremos usar. Por padrão, a API retorna um único objeto de resultado, portanto, se quisermos vários resultados, temos que envolver nossa consulta de ```media``` em uma consulta de ```Page```. A consulta de página também fornece o campo ```pageInfo```, que fornece informações sobre a página atual e a contagem total de resultados.
@@ -352,7 +349,6 @@ async function getAnime(query) {
   }).catch((err) => console.log(err.message));
    
   console.log(result.data.data.Page.media); // this returns an array of the the results that corresponds to the options we passed in
-  
   ```
 É assim que os dados do resultado ficarão se eu pesquisar por “shingeki”.
 
@@ -446,7 +442,6 @@ async function getAnime(query) {
     }
   }
 }
-
 ```
 
 É ... basicamente isso. Agora você sabe como obter dados de seu anime favorito com apenas algumas linhas de código.
