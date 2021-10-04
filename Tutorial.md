@@ -195,6 +195,7 @@ export default Card;
 ```
 Observe como ocorre o uso do state primeiro é necessário fazer o import da função em seguida inicia-la. A minha função 'Adicionar' chama a 'setValor' do state que recebe o valor inicial e adiciona mais um.
 
+[Tutorial Sobre react](https://drive.google.com/file/d/1ox4dGml_Pnbutj2DqLRA8j8nEkfgafWi/view?usp=sharing)
 
 # jest
 
