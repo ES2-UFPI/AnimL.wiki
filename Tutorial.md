@@ -305,7 +305,7 @@ Agora podemos passar os valores das variáveis que inicializamos em nossa consul
 };
 ```
 
-A parte principal do nosso código está pronta. Agora podemos combinar todos esses blocos de código com nossa chamada de api axios dentro de uma função assíncrona e estaremos CONCLUÍDOS.
+A parte principal do nosso código está pronta. Agora podemos combinar todos esses blocos de código com nossa chamada da api axios dentro de uma função assíncrona e estaremos CONCLUÍDOS.
 
 ```
 async function getAnime(query) {
