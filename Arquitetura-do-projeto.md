@@ -9,6 +9,11 @@ A camada de Dados interage com o banco de dados da aplicação diretamente. Ela 
 
 A comunicação entre as três camadas deverá se dar apenas nas direções indicadadas pelo diagrama. Isto é, a camada de Visualização não pode interagir com a camada de Dados diretamente, é sempre necessária a intervenção da camada Lógica. A razão disso se dá pelo fato de que, por descuido ou até por malícia, um cliente pode tentar alterar os dados da aplicação de forma que as regras desta sejam violadas; assim, a camada Lógica deve primeiro verificar a validade de uma determinada operação antes de passá-la para a camada de Dados.
 
+O diagrama a seguir descreve os três níveis de camadas. As camadas são lógicas. Elas podem ou não estar em execução no mesmo servidor físico.
+
+![](https://www.ibm.com/docs/pt-br/SS7K4U_9.0.5/com.ibm.websphere.zseries.doc/ae/images/thtrcs.gif)
+
+
 # Detalhamento
 ## Logica
 Os módulos da camada Lógica correspondem às principais classes de dados do produto. Cada um deles é responsável pela lógica relacionada àquela classe específica. Eles todos fazem parte de uma estrutura Lógica maior, que é responsável por, então, distribuir suas verificações e operações aos módulos adequados e, então, comunicar-se com a camada de Visualização ou a camada de Dados ou receber os resultados dos módulos.
