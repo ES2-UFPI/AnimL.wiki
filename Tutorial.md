@@ -443,3 +443,253 @@ async function getAnime(query) {
   }
 }
 ```
+
+
+# Como consumir uma API RESTful no React
+
+Estaremos construindo um aplicativo de lista de contatos simples para exibir o nome e o e-mail do contato e, em seguida, armazenar uma frase de efeito de um contato. Faremos uso deste [endpoint](http://jsonplaceholder.typicode.com/users), ele contém um despejo JSON de dados necessários para nosso aplicativo de lista de contatos.
+
+# Configurando o ambiente
+
+Instalar create-react-app
+
+Estaremos criando nosso aplicativo React usando uma ferramenta chamada create-react-app, ele vai ajudar você a configurar uma estrutura de pasta adequada e vinculação de ativos para seu aplicativo React. Execute este comando em seu terminal.
+
+```
+    npm i create-react-app
+```
+
+# Crie um novo projeto
+
+A seguir, criaremos um novo projeto usando ```create-react-app```. Portanto, você pode alternar para o diretório de sua preferência e executar este comando em seu terminal.
+
+```
+npx create-react-app react-api
+```
+
+Isso irá gerar alguns esqueletos que você precisará para colocar o aplicativo React em execução o mais rápido possível.
+
+Em seguida, execute o aplicativo usando o seguinte comando.
+
+```
+npm start
+```
+
+Isso abrirá automaticamente http://localhost:3000 no seu navegador e você obterá a página inicial padrão do ```create-react-app```.
+
+# Configuração do projeto
+
+A próxima etapa é modificar o arquivo App.js localizado na pasta src para ficar assim.
+
+```
+    // src/App.js
+
+    import React, {Component} from 'react';
+
+    class App extends Component {
+      render () {
+        return (
+          // JSX to render goes here...
+        );
+      }
+    }
+
+    export default App;
+```
+#Configurando bootstrap
+
+Em seguida, temos que vincular o CDN do bootstrap ao arquivo ```index.html```, que pode ser encontrado na pasta public.
+
+```
+    // public/index.html
+    ...
+    <head>
+      ...
+      <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+      ...
+    </head>
+    ...
+```
+
+Quando isso for feito, renderizaremos um cartão de bootstrap no arquivo ```App.js``` incluindo este trecho no método ```return()```.
+
+```
+    // src/App.js
+
+    import React, { Component } from 'react';
+
+    class App extends Component {
+      render() {
+        return (
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title">Steve Jobs</h5>
+              <h6 class="card-subtitle mb-2 text-muted">steve@apple.com</h6>
+              <p class="card-text">Stay Hungry, Stay Foolish</p>
+            </div>
+          </div>
+        );
+      }
+    }
+
+    export default App;
+```
+ Se recarregarmos nosso aplicativo, as seguintes alterações refletirão a exibição do nome do contato, e-mail e frase de efeito em um cartão de bootstrap.
+
+ # Alimentando dados dinâmicos da API
+
+ A maioria dos aplicativos da web modernos usa o protocolo REST para se comunicarem entre si. Para isso, os dados são enviados como JSON (JavaScript Object Notation) para a API. Por sua vez, a API retorna uma carga útil JSON que pode ser dados estáticos ou dinâmicos. Nosso aplicativo analisará e exibirá os dados de maneira apresentável, tornando-os atraentes para o usuário.
+
+ Abaixo está uma resposta JSON típica do [descarregamento](http://jsonplaceholder.typicode.com/users) da lista de contatos:
+
+```
+ [
+      {
+        "id": 1,
+        "name": "Leanne Graham",
+        "username": "Bret",
+        "email": "Sincere@april.biz",
+        "address": {
+          "street": "Kulas Light",
+          "suite": "Apt. 556",
+          "city": "Gwenborough",
+          "zipcode": "92998-3874",
+          "geo": {
+            "lat": "-37.3159",
+            "lng": "81.1496"
+          }
+        },
+        "phone": "1-770-736-8031 x56442",
+        "website": "hildegard.org",
+        "company": {
+          "name": "Romaguera-Crona",
+          "catchPhrase": "Multi-layered client-server neural-net",
+          "bs": "harness real-time e-markets"
+        }
+      }
+    ]
+```
+
+ # Criação de um estado
+
+Um estado é simplesmente um objeto que contém dados pendentes para serem renderizados. É aqui que armazenaremos a saída da chamada de API.
+
+```
+    // src/App.js
+
+    import React, { Component } from 'react';
+
+    class App extends Component {
+
+      state = {
+        contacts: []
+      }
+      ...
+    }
+```
+
+No fragmento acima, criamos um estado para armazenar a saída de nossa solicitação de API.
+
+ # Chamando a API
+
+Para buscar nossa lista de contatos, usaremos um método ```componentDidMount()``` em nosso arquivo ```App.js```. Este método é executado imediatamente quando nosso componente é montado e também faremos nossa solicitação de API nesse método.
+
+```
+    // src/App.js
+
+    import React, { Component } from 'react'
+
+    class App extends Component {
+      ...
+      componentDidMount() {
+        fetch('http://jsonplaceholder.typicode.com/users')
+        .then(res => res.json())
+        .then((data) => {
+          this.setState({ contacts: data })
+        })
+        .catch(console.log)
+      }
+      ...
+    }
+```
+
+```fetch('http://jsonplaceholder.typicode.com/users')``` fará uma solicitação GET ao endpoint ```.then(res => res.json())``` analisa a saida para o JSON, ```.then((data) => {this.setState({ contacts: data })})``` define o valor do nosso estado para a saída da chamada de API e finalmente ```.catch (console.log)``` registra qualquer erro que obtivermos no console.
+
+ # Criando nosso componente de contatos
+
+Em seguida, criaremos um componente para renderizar os resultados como cartões. Para conseguir isso, criaremos um componente criando uma nova subpasta chamada ```components``` no diretório ```src```, seguida da criação de um arquivo ```contacts.js``` no diretório ```components``` executando:
+
+```
+$ mkdir src/components
+$ touch src/components/contacts.js
+```
+
+O conteúdo do arquivo do componente ```contacts.js``` será o seguinte:
+```
+    // src/components/contacts.js
+
+    import React from 'react'
+
+    const Contacts = ({ contacts }) => {
+      return (
+        <div>
+          <center><h1>Contact List</h1></center>
+          {contacts.map((contact) => (
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">{contact.name}</h5>
+                <h6 class="card-subtitle mb-2 text-muted">{contact.email}</h6>
+                <p class="card-text">{contact.company.catchPhrase}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      )
+    };
+
+    export default Contacts
+```
+
+O método ```Contacts``` aceita o estado de ```contacts``` que criamos anteriormente e, em seguida, retorna uma versão mapeada do estado, que faz um loop no cartão de bootstrap para inserir o ```nome```, o ```e-mail``` e a ```frase de efeito``` do contato.
+
+ # Renderizando o componente de contatos
+
+A etapa final deste aplicativo é renderizar nosso componente em ```src/App.js```. Para fazer isso, temos que importar o componente para ```App.js```.
+
+```
+   // src/App.js
+
+    import React, { Component } from 'react';
+    import Contacts from './components/contacts';
+    ...
+```
+
+Então, em nosso método de renderização, temos que limpar tudo o que tínhamos lá antes e passar nosso componente junto com o estado de ```contacts``` para que ele seja renderizado.
+
+```
+    // src/App.js
+
+    import React, { Component } from 'react'
+    import Contacts from './components/contacts'
+
+    class App extends Component {
+      ...
+      render() {
+        return (
+          <Contacts contacts={this.state.contacts} />
+        )
+      }
+    }
+
+    export default App
+```
+
+ # Executando nosso aplicativo
+Se você ainda não tem seu aplicativo em execução, pode executá-lo usando o comando ```npm start```.
+
+![App Screenshot](https://images.ctfassets.net/1es3ne0caaid/562Cp96RBxy9hArfvoHmJ9/f3bb2f3db60b535708cd45ae878cf0b1/react-rest-api-3.png)
+
+Isso abrirá seu navegador para que você visualize o aplicativo ou mostrará alguns erros, caso tenha esquecido alguma coisa. Você pode visitar diretamente acessando ```http://localhost:3000```. Se a porta ```3000``` já estiver disponível, você será solicitado a alterá-la.
+
+![App Screenshot](https://images.ctfassets.net/1es3ne0caaid/7HhiEHl7512eNWwlO8lbmi/71d9f8df33ec07f19efca03103bbcbaa/react-rest-api-4.png)
+
