@@ -496,7 +496,7 @@ A próxima etapa é modificar o arquivo App.js localizado na pasta src para fica
 
     export default App;
 ```
-#Configurando bootstrap
+ # Configurando bootstrap
 
 Em seguida, temos que vincular o CDN do bootstrap ao arquivo ```index.html```, que pode ser encontrado na pasta public.
 
