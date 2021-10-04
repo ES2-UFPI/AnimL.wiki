@@ -149,6 +149,6 @@ Podemos ate fazer cálculos matemáticos simplesmente digitando:
 ```
 2 + 3
 ```
-para encerrar o node dentro do prompt de comando recomenda-se apertar "Control + C" duas vezes no teclado. Com isso temos o ambiente preparado para começar a trabalhar com node em nossa aplicação. Abaixo segue a versão em video deste tutorial: ![Preparando o ambiente](https://drive.google.com/file/d/1w-FZBr9mjRjtrYJVzAtmVPzJYMSq97Wq/view)
+para encerrar o node dentro do prompt de comando recomenda-se apertar "Control + C" duas vezes no teclado. Com isso temos o ambiente preparado para começar a trabalhar com node em nossa aplicação. Abaixo segue a versão em video deste tutorial: [Preparando o ambiente](https://drive.google.com/file/d/1w-FZBr9mjRjtrYJVzAtmVPzJYMSq97Wq/view)
 
 
