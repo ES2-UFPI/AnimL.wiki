@@ -133,8 +133,8 @@ https://nodejs.org/en/download/
 
 *Recomenda-se instalar a versão LTs pois ela é a versão mais estável.
  ## Hello world
-Para testarmos iremos utilizar o metodo REPL, onde, REPL significa Read Eval Print Loop e representa um ambiente de computador como um console do Windows ou shell Unix / Linux onde um comando é inserido e o sistema responde com uma saída em um modo interativo.
-Sendo assim, basta abrir o prompt de copmando e digitar:
+Para testarmos iremos utilizar o método REPL, onde, REPL significa Read Eval Print Loop e representa um ambiente de computador como um console do Windows ou shell Unix / Linux onde um comando é inserido e o sistema responde com uma saída em um modo interativo.
+Sendo assim, basta abrir o prompt de comando e digitar:
 
 ```
 node
@@ -151,4 +151,46 @@ Podemos ate fazer cálculos matemáticos simplesmente digitando:
 ```
 para encerrar o node dentro do prompt de comando recomenda-se apertar "Control + C" duas vezes no teclado. Com isso temos o ambiente preparado para começar a trabalhar com node em nossa aplicação. Abaixo segue a versão em video deste tutorial: [Preparando o ambiente](https://drive.google.com/file/d/1w-FZBr9mjRjtrYJVzAtmVPzJYMSq97Wq/view)
 
+##Simples aplicação Node.js
+### Passo 1
+Usamos a diretiva require para carregar o módulo http e armazenar a instância HTTP retornada em uma variável http da seguinte maneira:
+```
+var http = require("http");
+```
+### Passo 2
+Usamos a instância http criada e chamamos o método http.createServer () para criar uma instância do servidor e, em seguida, ligamos na porta 8081 usando o método listen associado à instância do servidor. Passe para ele uma função com parâmetros de solicitação e resposta. Escreva a implementação de amostra para sempre retornar "Hello World".
+```
+http.createServer(function (request, response) {
+   response.writeHead(200, {'Content-Type': 'text/plain'});
+    
+   response.end('Hello World\n');
+}).listen(8081);
+
+console.log('Server running at http://127.0.0.1:8081/');
+```
+O código acima é suficiente para criar um servidor HTTP que escuta, ou seja, espera por uma solicitação na porta 8081 na máquina local.
+### Passo 3
+Vamos colocar os passos 1 e 2 juntos em um arquivo chamado main.js e iniciar nosso servidor HTTP como mostrado abaixo:
+```
+var http = require("http");
+
+http.createServer(function (request, response) {
+
+   response.writeHead(200, {'Content-Type': 'text/plain'});
+   
+   response.end('Hello World\n');
+}).listen(8081);
+
+console.log('Server running at http://127.0.0.1:8081/');
+```
+Agora execute o main.js para iniciar o servidor da seguinte forma:
+```
+node main.js
+```
+Verifique a saída. O servidor foi iniciado.
+```
+Server running at http://127.0.0.1:8081/
+```
+### fazendo um request ao servidor
+Abra http://127.0.0.1:8081/ em qualquer navegador
 
