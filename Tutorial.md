@@ -118,3 +118,43 @@ export default Card;
 ```
 Observe como ocorre o uso do state primeiro é necessário fazer o import da função em seguida inicia-la. A minha função 'Adicionar' chama a 'setValor' do state que recebe o valor inicial e adiciona mais um.
 
+# Node
+Node.js é uma plataforma construída no tempo de execução do JavaScript do Chrome para construir facilmente aplicativos de rede rápidos e escaláveis. O Node.js usa um modelo de I/O sem bloqueio e orientado por eventos que o torna leve e eficiente, perfeito para aplicativos em tempo real com grande quantidade de dados que são executados em dispositivos distribuídos. Node.js é um ambiente de tempo de execução de plataforma cruzada de código aberto para o desenvolvimento de aplicativos do lado do servidor e de rede. Os aplicativos Node.js são escritos em JavaScript e podem ser executados no tempo de execução do Node.js no OS X, Microsoft Windows e Linux.
+
+## Instalação
+Primeiro vale testar se o Node ja não esta instalado no seu computador, para verificar isso basta abrir o Prompt de comando e digitar:
+
+```
+node -v
+
+```
+Se houver um erro voce pode instalar o Node seguindo o link a seguir:
+
+https://nodejs.org/en/download/
+
+*Recomenda-se instalar a versão LTs pois ela é a versão mais estável.
+ ## Hello world
+Para testarmos iremos utilizar o metodo REPL, onde, REPL significa Read Eval Print Loop e representa um ambiente de computador como um console do Windows ou shell Unix / Linux onde um comando é inserido e o sistema responde com uma saída em um modo interativo.
+Sendo assim, basta abrir o prompt de copmando e digitar:
+
+```
+node
+
+```
+Agora podemos escrever códigos em javascript dentro do prompt de comando. Para testarmos iremos escrever uma simples mensagem "hello World"
+
+```
+console.log('hello world')
+
+```
+Podemos ate fazer cálculos matemáticos simplesmente digitando:
+
+```
+2 + 3
+
+```
+para encerrar o node dentro do prompt de comando recomenda-se apertar "Control + C" duas vezes no teclado. Abaixo segue a versão em video deste tutorial:
+https://drive.google.com/file/d/1w-FZBr9mjRjtrYJVzAtmVPzJYMSq97Wq/view
+Com isso temos o ambiente preparado para começar a trabalhar com node em nossa aplicação.
+
+
