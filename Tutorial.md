@@ -693,3 +693,5 @@ Isso abrirá seu navegador para que você visualize o aplicativo ou mostrará al
 
 ![App Screenshot](https://images.ctfassets.net/1es3ne0caaid/7HhiEHl7512eNWwlO8lbmi/71d9f8df33ec07f19efca03103bbcbaa/react-rest-api-4.png)
 
+Você pode conferir um vídeo desse tutorial [aqui](https://drive.google.com/file/d/1NeyaizTcScjbujbnhlWv7gEqsycl27iQ/view?usp=sharing).
+
