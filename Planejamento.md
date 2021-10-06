@@ -10,7 +10,6 @@ Duração | R$ 8
 Líder | Epaminondas
 
 
-## Papéis
 Papel | Nome
 --------- | ------
 Desenvolvedor e Avaliador | João Matheus
