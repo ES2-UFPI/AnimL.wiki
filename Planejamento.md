@@ -20,10 +20,10 @@ Desenvolvedor e Avaliador | Epaminondas
 
 ## História planejada do Sprint
 
-Backlog item | Atividade | Issues
---------- | ------ | ------
-Tarefa aqui | João Matheus | 1
-Tarefa aqui | Gabriel | 2
-Tarefa aqui | Fernando | 3
-Tarefa aqui | Epaminondas | 4
+Backlog item | Atividade | Issues | Pontos
+--------- | ------ | ------ | ------
+Tarefa aqui | João Matheus | 1 |
+Tarefa aqui | Gabriel | 2 |
+Tarefa aqui | Fernando | 3 |
+Tarefa aqui | Epaminondas | 4 |
 
