@@ -24,10 +24,15 @@ Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
 PB-1 Listagem de animes | Função Pesquisar um anime | #2 | 0 | Ninguém | não |
 PB-1 Listagem de animes  | Retorna uma Lista de animes | #1 | 0 | Ninguém | não |
+PB-1 Listagem de animes | Cria pesquisar anime/front-end | #2 | 0 | Ninguém | não |
+PB-1 Listagem de animes  | Criar Lista de animes/front-end | #1 | 0 | Ninguém | não |
 PB-3 Lista de animes favoritos | Criar função remover anime favorito | #6 | 0 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Criar função ver lista de favoritos | #8 | 0 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Criar função adicionar anime aos favorito | #8 | 0 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Criar tabela no banco de dados para representar a lista de favoritos | #8 | 0 | Ninguém | não |
+PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | #6 | 0 | Ninguém | não |
+PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | #8 | 0 | Ninguém | não |
+PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | #8 | 0 | Ninguém | não |
 PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #8 | 0 | Ninguém | não |
 PB-2 Visualizar um anime  | Buscar informações de um anime | #8 | 0 | Ninguém | não |
 
