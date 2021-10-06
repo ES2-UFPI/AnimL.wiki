@@ -22,8 +22,8 @@ Desenvolvedor e Avaliador | Epaminondas
 
 Backlog item | Atividade | Issues
 --------- | ------ | ------
-Desenvolvedor e Avaliador | João Matheus | 1
-Desenvolvedor e Avaliador | Gabriel | 2
-Desenvolvedor e Avaliador | Fernando | 3
-Desenvolvedor e Avaliador | Epaminondas | 4
+Tarefa aqui | João Matheus | 1
+Tarefa aqui | Gabriel | 2
+Tarefa aqui | Fernando | 3
+Tarefa aqui | Epaminondas | 4
 
