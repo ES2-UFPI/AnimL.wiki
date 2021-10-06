@@ -20,11 +20,10 @@ Desenvolvedor e Avaliador | Epaminondas
 
 ## História planejada do Sprint
 
-## Papéis
+Backlog item | Atividade | Issues
+--------- | ------ | ------
+Desenvolvedor e Avaliador | João Matheus | 1
+Desenvolvedor e Avaliador | Gabriel | 2
+Desenvolvedor e Avaliador | Fernando | 3
+Desenvolvedor e Avaliador | Epaminondas | 4
 
-Backlog item | Atividade | Pontos| Responsável | Finalizada
---------- | ----------- 
-Desenvolvedor | Epaminondas 
-Desenvolvedor | Epaminondas 
-Desenvolvedor | Epaminondas 
-Desenvolvedor | Epaminondas 
