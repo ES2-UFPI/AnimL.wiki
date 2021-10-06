@@ -29,7 +29,7 @@ PB-1 Listagem de animes  | Criar Lista de animes/front-end | #10 | 3 | Ninguém 
 PB-3 Lista de animes favoritos | Criar função remover anime favorito | #6 | 2 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Criar função retorna lista de favoritos | #8 | 2 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Criar função adicionar anime aos favorito | #5 | 2 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Criar tabela no banco de dados para representar a lista de favoritos | #7 | 0 | Ninguém | não |
+PB-3 Lista de animes favoritos  | Criar tabela no banco de dados para representar a lista de favoritos | #7 | 1 | Ninguém | não |
 PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | #11 | 1 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | #12 | 2 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | #13 | 1 | Ninguém | não |
