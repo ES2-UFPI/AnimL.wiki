@@ -4,9 +4,9 @@
 Descrição | Valor
 --------- | ------
 Data Inicio | 06/10/2021
-Data de término | A decidir
-Total de pontos | R$ 28
-Duração | Calculando
+Data de término | Em andamento
+Total de pontos |  28
+Duração | Em andamento
 Líder | Epaminondas
 
 
