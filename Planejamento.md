@@ -3,8 +3,8 @@
 ## Informação do Sprint
 Descrição | Valor
 --------- | ------
-Data Inicio | R$ 10
-Data de término | R$ 8
+Data Inicio | 06/10/2021
+Data de término | A decidir
 Total de pontos | R$ 7
 Duração | R$ 8
 Líder | Epaminondas
@@ -22,8 +22,10 @@ Desenvolvedor e Avaliador | Epaminondas
 
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
-Tarefa aqui | João Matheus | 1 | 20 | 20 | 20 |
-Tarefa aqui | Gabriel | 2 | 20 | 20 | 20 |
-Tarefa aqui | Fernando | 3 | 20 | 20 | 20 |
-Tarefa aqui | Epaminondas | 4 | 20 | 20 | 20 |
+Tarefa aqui | Função Pesquisar um anime | #2 | 0 | Ninguém | não |
+Tarefa aqui | Retorna uma Lista de animes | #1 | 0 | Ninguém | não |
+Tarefa aqui | Criar função remover anime favorito | #6 | 0 | Ninguém | não |
+Tarefa aqui | Criar função ver lista de favoritos | #8 | 0 | Ninguém | não |
+Tarefa aqui | Criar função adicionar anime aos favorito | #8 | 0 | Ninguém | não |
+Tarefa aqui | Criar tabela no banco de dados para representar a lista de favoritos | #8 | 0 | Ninguém | não |
 
