@@ -23,8 +23,8 @@ Desenvolvedor e Avaliador | Epaminondas
 ## Papéis
 
 Backlog item | Atividade | Pontos| Responsável | Finalizada
---------- | ----------- | --------- | ----------- | --------- | ----------- 
-Desenvolvedor | Epaminondas |bla | bla | bla | bla |
-Desenvolvedor | Epaminondas |bla | bla | bla | bla |
-Desenvolvedor | Epaminondas |bla | bla | bla | bla |
-Desenvolvedor | Epaminondas |bla | bla | bla | bla |
+--------- | ----------- 
+Desenvolvedor | Epaminondas 
+Desenvolvedor | Epaminondas 
+Desenvolvedor | Epaminondas 
+Desenvolvedor | Epaminondas 
