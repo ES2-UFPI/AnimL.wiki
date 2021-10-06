@@ -5,8 +5,8 @@ Descrição | Valor
 --------- | ------
 Data Inicio | 06/10/2021
 Data de término | A decidir
-Total de pontos | R$ 7
-Duração | R$ 8
+Total de pontos | R$ 28
+Duração | Calculando
 Líder | Epaminondas
 
 
