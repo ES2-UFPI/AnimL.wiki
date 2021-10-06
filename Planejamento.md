@@ -20,3 +20,11 @@ Desenvolvedor e Avaliador | Epaminondas
 
 
 ## História planejada do Sprint
+
+## Papéis
+Backlog item| Atividade | Pontos| Responsável | Finalizada
+--------- | ----------- | --------- | ----------- | --------- | ----------- |
+Desenvolvedor e Avaliador | Epaminondas |bla | bla | bla | bla |
+Desenvolvedor e Avaliador | Epaminondas |bla | bla | bla | bla |
+Desenvolvedor e Avaliador | Epaminondas |bla | bla | bla | bla |
+Desenvolvedor e Avaliador | Epaminondas |bla | bla | bla | bla |
