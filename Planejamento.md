@@ -21,7 +21,7 @@ Desenvolvedor e Avaliador | Epaminondas
 ## História planejada do Sprint
 
 Backlog item | Atividade | Issues | Pontos | Responsável
---------- | ------ | ------ | ------ | ------ | ------
+--------- | ------ | ------ | ------ | ------ 
 Tarefa aqui | João Matheus | 1 | 20 |
 Tarefa aqui | Gabriel | 2 | 20 |
 Tarefa aqui | Fernando | 3 | 20 |
