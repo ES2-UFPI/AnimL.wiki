@@ -7,7 +7,7 @@ Data Inicio | 06/10/2021
 Data de término | Em andamento
 Total de pontos |  28
 Duração | Em andamento
-Líder | Epaminondas
+Líder | João Matheus
 
 
 Papel | Nome
