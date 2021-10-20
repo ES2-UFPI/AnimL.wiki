@@ -37,6 +37,15 @@ PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #14 | 4 | Nin
 PB-2 Visualizar um anime  | Buscar informações de um anime | #15 | 3 | Ninguém | não |
 PB-1 Listagem de animes  | Configurar o banco de dados | #15 | 1 | Fernando Miranda | Sim |
 
+## Avaliação de desempenho
+
+Membro | Desempenho | Avaliação
+--------- | ------ |
+Epaminodas | Executou as atividades encarregadas. | 1.0
+Fernando | Executou as atividades encarregadas e auxiliou os demais. | 1.3
+Gabriel | Executou as atividades encarregadas com certa dificuldade. | 1.0
+João Matheus | Teve dificuldade em executar as atividades planejadas. | 0.7
+
 # Sprint Review
 ## Planejado
 - Lista de Favoritos: possibilidade de adicionar e remover um anime aos favoritos;
@@ -52,15 +61,6 @@ PB-1 Listagem de animes  | Configurar o banco de dados | #15 | 1 | Fernando Mira
 - Uma lista de animes na home mais sem estilização ainda.
 - Um pesquisar bem primitivo.
 - Adicionar anime aos favoritos foi feito somente o back-end.
-
-## Avaliação de desempenho
-
-Membro | Desempenho | Avaliação
---------- | ------
-Epaminodas | Executou as atividades encarregadas. | 1.0
-Fernando | Executou as atividades encarregadas e auxiliou os demais. | 1.2
-Gabriel | Executou as atividades encarregadas com certa dificuldade. | 1.0
-João Matheus | Teve dificuldade em executar as atividades planejadas. | 0.8
 
 # Sprint Retrospective 
 ## Problemas
