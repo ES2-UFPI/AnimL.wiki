@@ -49,9 +49,11 @@ Pagina para vizualizar anime: pagina para vizualizar informações de anime espe
 
 # Sprint Retrospective 
 ## Problemas
+- Dificuldade com o entendimento e utilização das tecnologias adotadas;
 - Percebemos que as atividades poderiam ser divididas em partes ainda menores só quando o desenvolvimento foi iniciado;
 - Os pontos dados para as atividades foram menores do que realmente seriam.
 
 ## Ações 
-- Dividir itens do Product Backlog em atividades ainda menores;
+- Discursão e ajuda mútua entre os integrantes;
+- Dividir itens do Product Backlog em atividades menores;
 - Melhorar a atribuição dos pontos de cada atividade.
