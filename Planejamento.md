@@ -23,7 +23,7 @@ Desenvolvedor e Avaliador | Epaminondas
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
 PB-1 Listagem de animes | Função Pesquisar um anime | #2 | 3 | Epaminondas | Sim |
-PB-1 Listagem de animes  | Retorna uma Lista de animes | #1 | 2 | Ninguém | Sim |
+PB-1 Listagem de animes  | Retorna uma Lista de animes | #1 | 2 | João Matheus | Sim |
 PB-1 Listagem de animes | Cria pesquisar anime/front-end | #9 | 1 | Ninguém | não |
 PB-1 Listagem de animes  | Criar Lista de animes/front-end | #10 | 3 | Ninguém | não |
 PB-3 Lista de animes favoritos | Criar função remover anime favorito | #6 | 2 | Fernando | Sim |
