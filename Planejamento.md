@@ -46,3 +46,12 @@ Pesquisar por um anime: Pesquisar por um anime especifico;
 Vizualizar uma lista de animes: Ver uma lista de animes na home;
 
 Pagina para vizualizar anime: pagina para vizualizar informações de anime especifico
+
+# Sprint Retrospective 
+## Problemas
+- Percebemos que as atividades poderiam ser divididas em partes ainda menores só quando o desenvolvimento foi iniciado;
+- Os pontos dados para as atividades foram menores do que realmente seriam.
+
+## Ações 
+- Dividir itens do Product Backlog em atividades ainda menores;
+- Melhorar a atribuição dos pontos de cada atividade.
