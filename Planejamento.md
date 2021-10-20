@@ -47,6 +47,12 @@ Vizualizar uma lista de animes: Ver uma lista de animes na home;
 
 Pagina para vizualizar anime: pagina para vizualizar informações de anime especifico
 
+# Implementado
+
+- Uma lista de animes na home mais sem estilização ainda.
+- Um pesquisar bem primitivo.
+- Adicionar anime aos favoritos foi feito somente o back-end.
+
 ## Avaliação de desempenho
 
 Membro | Desempenho | Avaliação
