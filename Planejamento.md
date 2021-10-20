@@ -40,7 +40,7 @@ PB-1 Listagem de animes  | Configurar o banco de dados | #15 | 1 | Fernando Mira
 ## Avaliação de desempenho
 
 Membro | Desempenho | Avaliação
------- | ------ 
+------ | ------ | ------ |
 Epaminodas | Executou as atividades encarregadas. | 1.0
 Fernando | Executou as atividades encarregadas e auxiliou os demais. | 1.3
 Gabriel | Executou as atividades encarregadas com certa dificuldade. | 1.0
