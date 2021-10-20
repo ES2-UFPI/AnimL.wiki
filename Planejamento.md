@@ -41,10 +41,10 @@ PB-1 Listagem de animes  | Configurar o banco de dados | #15 | 1 | Fernando Mira
 
 Membro | Desempenho | Avaliação
 ------ | ------ | ------ |
-Epaminodas | Executou as atividades encarregadas. | 1.0
-Fernando | Executou as atividades encarregadas e auxiliou os demais. | 1.3
-Gabriel | Executou as atividades encarregadas com certa dificuldade. | 1.0
-João Matheus | Teve dificuldade em executar as atividades planejadas. | 0.7
+Epaminodas | Executou as atividades encarregadas. | 0.8
+Fernando | Executou as atividades encarregadas e auxiliou os demais. | 1.6
+Gabriel | Executou as atividades encarregadas com certa dificuldade. | 0.8
+João Matheus | Teve dificuldade em executar as atividades planejadas. | 0.8
 
 # Sprint Review
 ## Planejado
