@@ -47,6 +47,15 @@ Vizualizar uma lista de animes: Ver uma lista de animes na home;
 
 Pagina para vizualizar anime: pagina para vizualizar informações de anime especifico
 
+## Avaliação de desempenho
+
+Membro | Desempenho | Avaliação
+--------- | ------
+Epaminodas | Executou as atividades encarregadas. | 1.0
+Fernando | Executou as atividades encarregadas e auxiliou os demais. | 1.2
+Gabriel | Executou as atividades encarregadas com certa dificuldade. | 1.0
+João Matheus | Teve dificuldade em executar as atividades planejadas. | 0.8
+
 # Sprint Retrospective 
 ## Problemas
 - Dificuldade com o entendimento e utilização das tecnologias adotadas;
