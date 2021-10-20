@@ -37,5 +37,12 @@ PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #14 | 4 | Nin
 PB-2 Visualizar um anime  | Buscar informações de um anime | #15 | 3 | Ninguém | não |
 PB-1 Listagem de animes  | Configurar o banco de dados | #15 | 1 | Ninguém | não |
 
+# Sprint Review
+## Planejado
+Lista de Favoritos: possibilidade de adicionar e remover um anime aos favoritos;
 
+Pesquisar por um anime: Pesquisar por um anime especifico;
 
+Vizualizar uma lista de animes: Ver uma lista de animes na home;
+
+Pagina para vizualizar anime: pagina para vizualizar informações de anime especifico
