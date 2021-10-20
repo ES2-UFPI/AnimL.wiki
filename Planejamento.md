@@ -4,9 +4,9 @@
 Descrição | Valor
 --------- | ------
 Data Inicio | 06/10/2021
-Data de término | Em andamento
+Data de término | 20/10/2021
 Total de pontos |  28
-Duração | Em andamento
+Duração | 14 dias
 Líder | João Matheus
 
 
@@ -22,8 +22,8 @@ Desenvolvedor e Avaliador | Epaminondas
 
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
-PB-1 Listagem de animes | Função Pesquisar um anime | #2 | 3 | Ninguém | não |
-PB-1 Listagem de animes  | Retorna uma Lista de animes | #1 | 2 | Ninguém | não |
+PB-1 Listagem de animes | Função Pesquisar um anime | #2 | 3 | Ninguém | Sim |
+PB-1 Listagem de animes  | Retorna uma Lista de animes | #1 | 2 | Ninguém | Sim |
 PB-1 Listagem de animes | Cria pesquisar anime/front-end | #9 | 1 | Ninguém | não |
 PB-1 Listagem de animes  | Criar Lista de animes/front-end | #10 | 3 | Ninguém | não |
 PB-3 Lista de animes favoritos | Criar função remover anime favorito | #6 | 2 | Ninguém | não |
@@ -35,7 +35,7 @@ PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | #12 | 2 | Nin
 PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | #13 | 1 | Ninguém | não |
 PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #14 | 4 | Ninguém | não |
 PB-2 Visualizar um anime  | Buscar informações de um anime | #15 | 3 | Ninguém | não |
-PB-1 Listagem de animes  | Configurar o banco de dados | #15 | 1 | Ninguém | não |
+PB-1 Listagem de animes  | Configurar o banco de dados | #15 | 1 | Fernando Miranda | Sim |
 
 # Sprint Review
 ## Planejado
