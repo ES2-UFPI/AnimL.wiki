@@ -39,13 +39,13 @@ PB-1 Listagem de animes  | Configurar o banco de dados | #15 | 1 | Ninguém | n�
 
 # Sprint Review
 ## Planejado
-Lista de Favoritos: possibilidade de adicionar e remover um anime aos favoritos;
+- Lista de Favoritos: possibilidade de adicionar e remover um anime aos favoritos;
 
-Pesquisar por um anime: Pesquisar por um anime especifico;
+- Pesquisar por um anime: Pesquisar por um anime especifico;
 
-Vizualizar uma lista de animes: Ver uma lista de animes na home;
+- Vizualizar uma lista de animes: Ver uma lista de animes na home;
 
-Pagina para vizualizar anime: pagina para vizualizar informações de anime especifico
+- Pagina para vizualizar anime: pagina para vizualizar informações de anime especifico
 
 # Implementado
 
