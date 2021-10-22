@@ -61,3 +61,14 @@ João Matheus | Teve dificuldade em executar as atividades planejadas. | 0.8
 - Uma lista de animes na home mais sem estilização ainda.
 - Um pesquisar bem primitivo.
 - Adicionar anime aos favoritos foi feito somente o back-end.
+
+# Sprint Retrospective 
+## Problemas
+- Dificuldade com o entendimento e utilização das tecnologias adotadas;
+- Os pontos dados para as atividades foram menores do que realmente seriam.
+- Falta de uma melhor comunicação entre os integrantes.
+
+## Ações 
+- Discursão e ajuda mútua entre os integrantes;
+- Melhorar a atribuição dos pontos de cada atividade.
+- Maior comprometimento e engajamento por parte dos integrantes.
