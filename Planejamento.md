@@ -97,7 +97,7 @@ Desenvolvedor e Avaliador | Epaminondas
 
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
-PB-1 Listagem de animes | Cria pesquisar anime/front-end | #9 | 1 | Ninguém | não |
+PB-1 Listagem de animes | Cria pesquisar anime/front-end | #9 | 4 | Ninguém | não |
 PB-1 Listagem de animes  | Criar Lista de animes/front-end | #10 | 3 | Ninguém | não |
 PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | #11 | 1 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | #12 | 2 | Ninguém | não |
