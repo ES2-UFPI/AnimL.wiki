@@ -102,7 +102,7 @@ PB-1 Listagem de animes  | Criar Lista de animes/front-end | #10 | 3 | Ninguém 
 PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | #11 | 4 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | #12 | 5 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | #13 | 5 | Ninguém | não |
-PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | #- | 7 | Ninguém | não |
+PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | #31 | 7 | Ninguém | não |
 PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | #29 | 6 | Ninguém | não |
 PB-4 Calendário  | Exibir em formato Calendário/front-end | #30 | 7 | Ninguém | não |
 PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #14 | 6 | Ninguém | não |
