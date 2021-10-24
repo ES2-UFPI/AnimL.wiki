@@ -33,8 +33,8 @@ PB-3 Lista de animes favoritos  | Criar tabela no banco de dados para representa
 PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | #11 | 1 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | #12 | 2 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | #13 | 1 | Ninguém | não |
-PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #14 | 4 | Epaminondas | Sim |
-PB-2 Visualizar um anime  | Buscar informações de um anime | #15 | 3 | Epaminondas | Sim |
+PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #14 | 4 | Ninguém | Não |
+PB-2 Visualizar um anime  | Buscar informações de um anime | #15 | 3 | Ninguém | Não |
 PB-1 Listagem de animes  | Configurar o banco de dados | #15 | 1 | Fernando Miranda e Gabriel Soares | Sim |
 
 ## Avaliação de desempenho
@@ -105,3 +105,4 @@ PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | #13 | 1 
 PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | #- | - | Ninguém | não |
 PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | #- | - | Ninguém | não |
 PB-4 Calendário  | Exibir em formato Calendário/front-end | #- | - | Ninguém | não |
+PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #14 | 4 | Ninguém | não |
