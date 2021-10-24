@@ -72,3 +72,23 @@ João Matheus | Teve dificuldade em executar as atividades planejadas. | 0.8
 - Discursão e ajuda mútua entre os integrantes;
 - Melhorar a atribuição dos pontos de cada atividade.
 - Maior comprometimento e engajamento por parte dos integrantes.
+
+
+# 2º Iteração
+
+## Informação do Sprint
+Descrição | Valor
+--------- | ------
+Data Inicio | 25/10/2021
+Data de término | Em andamento
+Total de pontos |  0
+Duração | 0
+Líder | Epaminondas
+
+
+Papel | Nome
+--------- | ------
+Desenvolvedor e Avaliador | João Matheus
+Desenvolvedor e Avaliador | Gabriel
+Desenvolvedor e Avaliador | Fernando
+Desenvolvedor e Avaliador | Epaminondas
