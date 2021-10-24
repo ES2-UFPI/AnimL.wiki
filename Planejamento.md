@@ -27,8 +27,8 @@ PB-1 Listagem de animes  | Retorna uma Lista de animes | #1 | 2 | João Matheus 
 PB-1 Listagem de animes | Cria pesquisar anime/front-end | #9 | 1 | Ninguém | não |
 PB-1 Listagem de animes  | Criar Lista de animes/front-end | #10 | 3 | Ninguém | não |
 PB-3 Lista de animes favoritos | Criar função remover anime favorito | #6 | 2 | Fernando | Sim |
-PB-3 Lista de animes favoritos  | Criar função retorna lista de favoritos | #8 | 2 | Fernando| não |
-PB-3 Lista de animes favoritos  | Criar função adicionar anime aos favorito | #5 | 2 | Fernando| não |
+PB-3 Lista de animes favoritos  | Criar função retorna lista de favoritos | #8 | 2 | Fernando| sim |
+PB-3 Lista de animes favoritos  | Criar função adicionar anime aos favorito | #5 | 2 | Fernando| sim |
 PB-3 Lista de animes favoritos  | Criar tabela no banco de dados para representar a lista de favoritos | #7 | 1 | Fernando Miranda| Sim |
 PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | #11 | 1 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | #12 | 2 | Ninguém | não |
