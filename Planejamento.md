@@ -99,10 +99,10 @@ Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
 PB-1 Listagem de animes | Cria pesquisar anime/front-end | #9 | 4 | Ninguém | não |
 PB-1 Listagem de animes  | Criar Lista de animes/front-end | #10 | 3 | Ninguém | não |
-PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | #11 | 1 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | #12 | 2 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | #13 | 1 | Ninguém | não |
-PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | #- | - | Ninguém | não |
-PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | #- | - | Ninguém | não |
-PB-4 Calendário  | Exibir em formato Calendário/front-end | #- | - | Ninguém | não |
-PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #14 | 4 | Ninguém | não |
+PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | #11 | 4 | Ninguém | não |
+PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | #12 | 5 | Ninguém | não |
+PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | #13 | 5 | Ninguém | não |
+PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | #- | 7 | Ninguém | não |
+PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | #- | 6 | Ninguém | não |
+PB-4 Calendário  | Exibir em formato Calendário/front-end | #- | 7 | Ninguém | não |
+PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #14 | 6 | Ninguém | não |
