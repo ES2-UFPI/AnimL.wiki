@@ -79,9 +79,9 @@ João Matheus | Teve dificuldade em executar as atividades planejadas. | 0.8
 ## Informação do Sprint
 Descrição | Valor
 --------- | ------
-Data Inicio | 25/10/2021
+Data Inicio | 27/10/2021
 Data de término | Em andamento
-Total de pontos |  0
+Total de pontos |  47
 Duração | 0
 Líder | Epaminondas
 
