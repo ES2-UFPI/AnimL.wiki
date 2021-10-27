@@ -30,11 +30,11 @@ PB-3 Lista de animes favoritos | Criar função remover anime favorito | #6 | 2 
 PB-3 Lista de animes favoritos  | Criar função retorna lista de favoritos | #8 | 2 | Fernando| sim |
 PB-3 Lista de animes favoritos  | Criar função adicionar anime aos favorito | #5 | 2 | Fernando| sim |
 PB-3 Lista de animes favoritos  | Criar tabela no banco de dados para representar a lista de favoritos | #7 | 1 | Fernando Miranda| Sim |
-PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | #11 | 1 | Ninguém | não |
+PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | [#11](https://github.com/ES2-UFPI/AnimL/issues/11) | 1 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | #12 | 2 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | #13 | 1 | Ninguém | não |
-PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #14 | 4 | Ninguém | Não |
-PB-2 Visualizar um anime  | Buscar informações de um anime | #15 | 3 | Ninguém | Não |
+PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | [#13](https://github.com/ES2-UFPI/AnimL/issues/13) | 1 | Ninguém | não |
+PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | [#14](https://github.com/ES2-UFPI/AnimL/issues/14) | 4 | Ninguém | Não |
+PB-2 Visualizar um anime  | Buscar informações de um anime | [#15](https://github.com/ES2-UFPI/AnimL/issues/15) | 3 | Ninguém | Não |
 PB-1 Listagem de animes  | Configurar o banco de dados | #15 | 1 | Fernando Miranda e Gabriel Soares | Sim |
 
 ## Avaliação de desempenho
@@ -98,11 +98,11 @@ Desenvolvedor e Avaliador | Epaminondas
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
 PB-1 Listagem de animes | Cria pesquisar anime/front-end | [#9](https://github.com/ES2-UFPI/AnimL/issues/9) | 4 | Ninguém | não |
-PB-1 Listagem de animes  | Criar Lista de animes/front-end | #10 | 3 | Ninguém | não |
-PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | #11 | 4 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | #12 | 5 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | #13 | 5 | Ninguém | não |
-PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | #31 | 7 | Ninguém | não |
-PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | #29 | 6 | Ninguém | não |
-PB-4 Calendário  | Exibir em formato Calendário/front-end | #30 | 7 | Ninguém | não |
-PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | #14 | 6 | Ninguém | não |
+PB-1 Listagem de animes  | Criar Lista de animes/front-end | [#10](https://github.com/ES2-UFPI/AnimL/issues/10) | 3 | Ninguém | não |
+PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | [#11](https://github.com/ES2-UFPI/AnimL/issues/11) | 4 | Ninguém | não |
+PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | [#12](https://github.com/ES2-UFPI/AnimL/issues/12) | 5 | Ninguém | não |
+PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | [#13](https://github.com/ES2-UFPI/AnimL/issues/13) | 5 | Ninguém | não |
+PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | [#31](https://github.com/ES2-UFPI/AnimL/issues/31) | 7 | Ninguém | não |
+PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | [#29](https://github.com/ES2-UFPI/AnimL/issues/29) | 6 | Ninguém | não |
+PB-4 Calendário  | Exibir em formato Calendário/front-end | [#30](https://github.com/ES2-UFPI/AnimL/issues/30) | 7 | Ninguém | não |
+PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | [#14](https://github.com/ES2-UFPI/AnimL/issues/14) | 6 | Ninguém | não |
