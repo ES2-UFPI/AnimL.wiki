@@ -121,7 +121,7 @@ João Matheus | Teve dificuldade em executar as atividades planejadas. | 1.0
 Membro | Issue | 
 ------ | ------ |
 Epaminodas | [49](https://github.com/ES2-UFPI/AnimL/issues/49) 
-Fernando | 
+Fernando |[50](https://github.com/ES2-UFPI/AnimL/issues/50)
 Gabriel | 
 João Matheus | [47](https://github.com/ES2-UFPI/AnimL/issues/47) 
 
