@@ -122,7 +122,7 @@ Membro | Issue |
 ------ | ------ |
 Epaminodas | [49](https://github.com/ES2-UFPI/AnimL/issues/49) 
 Fernando |[50](https://github.com/ES2-UFPI/AnimL/issues/50)
-Gabriel | 
+Gabriel |[52](https://github.com/ES2-UFPI/AnimL/pull/52#pullrequestreview-800393484) 
 João Matheus | [47](https://github.com/ES2-UFPI/AnimL/issues/47) 
 
 # Sprint Review
