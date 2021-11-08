@@ -116,6 +116,15 @@ Fernando | Executou as atividades encarregadas e ajudou o grupo na resolução d
 Gabriel | Executou as atividades encarregadas com certa dificuldade. | 0.9
 João Matheus | Teve dificuldade em executar as atividades planejadas. | 1.0
 
+## Criação dos testes
+
+Membro | Issue | 
+------ | ------ |
+Epaminodas |  
+Fernando | 
+Gabriel | 
+João Matheus | 
+
 # Sprint Review
 ## Planejado
 - Lista de animes favoritos.
