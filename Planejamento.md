@@ -97,7 +97,7 @@ Desenvolvedor e Avaliador | Epaminondas
 
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
-PB-1 Listagem de animes | Cria pesquisar anime/front-end | [#9](https://github.com/ES2-UFPI/AnimL/issues/9) | 4 | Ninguém | não |
+PB-1 Listagem de animes | Cria pesquisar anime/front-end | [#9](https://github.com/ES2-UFPI/AnimL/issues/9) | 4 | Gabriel | Sim |
 PB-1 Listagem de animes  | Criar Lista de animes/front-end | [#10](https://github.com/ES2-UFPI/AnimL/issues/10) | 3 | Fernando | Sim |
 PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | [#11](https://github.com/ES2-UFPI/AnimL/issues/11) | 4 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | [#12](https://github.com/ES2-UFPI/AnimL/issues/12) | 5 | Epaminodas | Sim |
