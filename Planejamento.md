@@ -52,9 +52,9 @@ João Matheus | Teve dificuldade em executar as atividades planejadas. | 0.8
 
 - Pesquisar por um anime: Pesquisar por um anime especifico;
 
-- Vizualizar uma lista de animes: Ver uma lista de animes na home;
+- Visualizar uma lista de animes: Ver uma lista de animes na home;
 
-- Pagina para vizualizar anime: pagina para vizualizar informações de anime especifico
+- Pagina para visualizar anime: pagina para visualizar informações de anime especifico
 
 # Implementado
 
@@ -106,3 +106,14 @@ PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | [#31](ht
 PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | [#29](https://github.com/ES2-UFPI/AnimL/issues/29) | 6 | Ninguém | não |
 PB-4 Calendário  | Exibir em formato Calendário/front-end | [#30](https://github.com/ES2-UFPI/AnimL/issues/30) | 7 | Epaminodas | Sim |
 PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | [#14](https://github.com/ES2-UFPI/AnimL/issues/14) | 6 | João Matheus | Sim |
+
+# Sprint Review
+## Planejado
+- Lista de animes favoritos.
+- Criação completa do calendário de lançamento dos animes. 
+- Página com informações de cada anime.
+
+## Implementado
+- Página com informações de cada anime.
+- Feito o front end da criação e da visualização da lista de animes favoritos.
+- Criado o front end do calendário de lançamentos semanais. 
