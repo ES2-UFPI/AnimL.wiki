@@ -107,6 +107,15 @@ PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | [#29](http
 PB-4 Calendário  | Exibir em formato Calendário/front-end | [#30](https://github.com/ES2-UFPI/AnimL/issues/30) | 7 | Epaminodas | Sim |
 PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | [#14](https://github.com/ES2-UFPI/AnimL/issues/14) | 6 | João Matheus | Sim |
 
+## Avaliação de desempenho
+
+Membro | Desempenho | Avaliação
+------ | ------ | ------ |
+Epaminodas | Executou as atividades planejadas e ajudou com o grupo com os testes. | 1.1
+Fernando | Executou as atividades encarregadas e ajudou o grupo na resolução de dúvidas. | 1.0
+Gabriel | Executou as atividades encarregadas com certa dificuldade. | 0.9
+João Matheus | Teve dificuldade em executar as atividades planejadas. | 1.0
+
 # Sprint Review
 ## Planejado
 - Lista de animes favoritos.
