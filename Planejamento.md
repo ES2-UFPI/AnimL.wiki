@@ -120,10 +120,10 @@ João Matheus | Teve dificuldade em executar as atividades planejadas. | 1.0
 
 Membro | Issue | 
 ------ | ------ |
-Epaminodas | [47](https://github.com/ES2-UFPI/AnimL/issues/47) 
+Epaminodas | 
 Fernando | 
 Gabriel | 
-João Matheus | 
+João Matheus | [47](https://github.com/ES2-UFPI/AnimL/issues/47) 
 
 # Sprint Review
 ## Planejado
