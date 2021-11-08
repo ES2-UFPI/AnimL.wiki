@@ -24,7 +24,7 @@ Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
 PB-1 Listagem de animes | Função Pesquisar um anime | #2 | 3 | Epaminondas | Sim |
 PB-1 Listagem de animes  | Retorna uma Lista de animes | #1 | 2 | João Matheus | Sim |
-PB-1 Listagem de animes | Cria pesquisar anime/front-end | #9 | 1 | Ninguém | não |
+PB-1 Listagem de animes | Cria pesquisar anime/front-end | #9 | 1 | Gabriel | Sim |
 PB-1 Listagem de animes  | Criar Lista de animes/front-end | #10 | 3 | Ninguém | não |
 PB-3 Lista de animes favoritos | Criar função remover anime favorito | #6 | 2 | Fernando | Sim |
 PB-3 Lista de animes favoritos  | Criar função retorna lista de favoritos | #8 | 2 | Fernando| sim |
@@ -98,11 +98,11 @@ Desenvolvedor e Avaliador | Epaminondas
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
 PB-1 Listagem de animes | Cria pesquisar anime/front-end | [#9](https://github.com/ES2-UFPI/AnimL/issues/9) | 4 | Ninguém | não |
-PB-1 Listagem de animes  | Criar Lista de animes/front-end | [#10](https://github.com/ES2-UFPI/AnimL/issues/10) | 3 | Ninguém | não |
+PB-1 Listagem de animes  | Criar Lista de animes/front-end | [#10](https://github.com/ES2-UFPI/AnimL/issues/10) | 3 | Fernando | Sim |
 PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | [#11](https://github.com/ES2-UFPI/AnimL/issues/11) | 4 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | [#12](https://github.com/ES2-UFPI/AnimL/issues/12) | 5 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | [#13](https://github.com/ES2-UFPI/AnimL/issues/13) | 5 | Ninguém | não |
+PB-3 Lista de animes favoritos  | Ver animes Favoritos/front-end | [#12](https://github.com/ES2-UFPI/AnimL/issues/12) | 5 | Epaminodas | Sim |
+PB-3 Lista de animes favoritos  | Botão adicionar um anime/front-end | [#13](https://github.com/ES2-UFPI/AnimL/issues/13) | 5 | João Matheus | Sim |
 PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | [#31](https://github.com/ES2-UFPI/AnimL/issues/31) | 7 | Ninguém | não |
 PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | [#29](https://github.com/ES2-UFPI/AnimL/issues/29) | 6 | Ninguém | não |
-PB-4 Calendário  | Exibir em formato Calendário/front-end | [#30](https://github.com/ES2-UFPI/AnimL/issues/30) | 7 | Ninguém | não |
-PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | [#14](https://github.com/ES2-UFPI/AnimL/issues/14) | 6 | Ninguém | não |
+PB-4 Calendário  | Exibir em formato Calendário/front-end | [#30](https://github.com/ES2-UFPI/AnimL/issues/30) | 7 | Epaminodas | Sim |
+PB-2 Visualizar um anime  | Criar pagina pra visualizar um anime | [#14](https://github.com/ES2-UFPI/AnimL/issues/14) | 6 | João Matheus | Sim |
