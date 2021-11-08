@@ -133,5 +133,5 @@ João Matheus | [47](https://github.com/ES2-UFPI/AnimL/issues/47)
 
 ## Implementado
 - Página com informações de cada anime.
-- Feito o front end da criação e da visualização da lista de animes favoritos.
-- Criado o front end do calendário de lançamentos semanais. 
+- Apenas o front end da criação e da visualização da lista de animes favoritos.
+- Somente o front end do calendário de lançamentos semanais. 
