@@ -56,7 +56,7 @@ João Matheus | Teve dificuldade em executar as atividades planejadas. | 0.8
 
 - Pagina para visualizar anime: pagina para visualizar informações de anime especifico
 
-# Implementado
+## Implementado
 
 - Uma lista de animes na home mais sem estilização ainda.
 - Um pesquisar bem primitivo.
