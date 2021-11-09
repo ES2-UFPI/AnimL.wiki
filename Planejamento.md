@@ -135,3 +135,12 @@ João Matheus | [47](https://github.com/ES2-UFPI/AnimL/issues/47)
 - Página com informações de cada anime.
 - Apenas o front end da criação e da visualização da lista de animes favoritos.
 - Somente o front end do calendário de lançamentos semanais. 
+
+# Sprint Retrospective 
+## Problemas
+- Certa dificuldade no desenvolvimento de testes.
+- Dificuldades em relação a integração contínua.
+- Falta de experiência no desenvolvimento do back-end.
+
+## Ações 
+- Aprofundamento sobre os temas que dificultaram o desenvolvimento da aplicação.
