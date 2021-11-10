@@ -169,10 +169,10 @@ Desenvolvedor e Avaliador | Epaminondas
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
 PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | [#11](https://github.com/ES2-UFPI/AnimL/issues/11) | 4 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Fazer o botão Adicionar anime funcionar | 5 | * | ** | ** |
-PB-3 Lista de animes favoritos  | Fazer o botão remover anime funcionar | 5 | * | ** | ** |
-PB-3 Lista de animes favoritos  | Estilização da lista de favoritos | ****** | * | ** | ** |
-PB-3 Lista de animes favoritos  | Criar NavBar com links para as páginas | ****** | * | ** | ** |
+PB-3 Lista de animes favoritos  | Fazer o botão Adicionar anime funcionar | # | 5 | ** | ** |
+PB-3 Lista de animes favoritos  | Fazer o botão remover anime funcionar | # | 5 | ** | ** |
+PB-3 Lista de animes favoritos  | Estilização da lista de favoritos | # | * | 6 | ** |
+PB-3 Lista de animes favoritos  | Criar NavBar com links para as páginas | # | 5 | ** | ** |
 PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | [#31](https://github.com/ES2-UFPI/AnimL/issues/31) | 7 | Ninguém | não |
 PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | [#29](https://github.com/ES2-UFPI/AnimL/issues/29) | 6 | Ninguém | não |
 PB-3 Calendário  | Estilização do Calendário  | ****** | * | ** | ** |
