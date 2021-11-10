@@ -154,7 +154,7 @@ Data Inicio | 10/11/2021
 Data de término | Em andamento
 Total de pontos | 50  
 Duração | 0
-Líder | 
+Líder | Fernando Miranda
 
 
 Papel | Nome
