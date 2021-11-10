@@ -169,7 +169,7 @@ Desenvolvedor e Avaliador | Epaminondas
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
 PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | [#11](https://github.com/ES2-UFPI/AnimL/issues/11) | 4 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Fazer o botão Adicionar anime funcionar | # | 5 | Ninguém | não |
+PB-3 Lista de animes favoritos  | Fazer o botão Adicionar anime funcionar | [#53](https://github.com/ES2-UFPI/AnimL/issues/53) | 5 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Fazer o botão remover anime funcionar | # | 5 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Estilização da lista de favoritos | # | 6 | Ninguém | não |
 PB-3 Lista de animes favoritos  | Criar NavBar com links para as páginas | [#54](https://github.com/ES2-UFPI/AnimL/issues/54) | 5 | Gabriel| não |
