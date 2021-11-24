@@ -38,3 +38,7 @@ describe("Home Page", () => {
     });
 });
 ```
+## Exemplo de test feito na aplicação.
+### Testando se o conteudo da home carrega.
+
+![exemplo](https://media.discordapp.net/attachments/890208674704941070/913137678688591892/code.png?width=535&height=427)
