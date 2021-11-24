@@ -185,7 +185,7 @@ PB-7 Notificação  | Notificar no email quando lançar novo episodio  | [#]() |
 
 Membro | Desempenho | Avaliação
 ------ | ------ | ------ |
-Epaminodas | Realizou todas as atividades previstas e ajudou no desenvolvimento dos testes | 1.6
+Epaminodas | Realizou todas as atividades previstas e ajudou no desenvolvimento dos testes | 1.5
 Fernando | Realizou todas as atividades previstas | 1.1
 Gabriel | Teve muita dificuldade em executar as tarefas e ficou devendo algumas delas | 0.5
 João Matheus | Realizou algumas atividades e corrigiu um bug importante | 0.9 
