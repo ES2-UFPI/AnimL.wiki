@@ -185,8 +185,8 @@ PB-7 Notificação  | Notificar no email quando lançar novo episodio  | [#]() |
 
 Membro | Desempenho | Avaliação
 ------ | ------ | ------ |
-Epaminodas |  | 1.5
-Fernando |  | 1.2
-Gabriel |  | 0.5
-João Matheus |  | 0.8 
+Epaminodas | Realizou todas as atividades previstas | 1.5
+Fernando | Realizou todas as atividades previstas | 1.2
+Gabriel | Teve muita dificuldade em executar as tarefas e ficou devendo algumas delas | 0.5
+João Matheus | Realizou algumas atividades e ajudou outros membros | 0.8 
 
