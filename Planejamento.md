@@ -190,3 +190,13 @@ Fernando | Realizou todas as atividades previstas | 1.1
 Gabriel | Teve muita dificuldade em executar as tarefas e ficou devendo algumas delas | 0.5
 João Matheus | Realizou algumas atividades e corrigiu um bug importante | 0.8 
 
+# Sprint Review
+## Planejado
+- 
+- 
+- 
+
+## Implementado
+- 
+- 
+- 
