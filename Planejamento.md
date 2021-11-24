@@ -168,16 +168,16 @@ Desenvolvedor e Avaliador | Epaminondas
 
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
-PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | [#11](https://github.com/ES2-UFPI/AnimL/issues/11) | 4 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Fazer o botão Adicionar anime funcionar | [#53](https://github.com/ES2-UFPI/AnimL/issues/53) | 5 | Fernando | Sim |
-PB-3 Lista de animes favoritos  | Fazer o botão remover anime funcionar | [#56](https://github.com/ES2-UFPI/AnimL/issues/56) | 5 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Estilização da lista de favoritos | [#57](https://github.com/ES2-UFPI/AnimL/issues/57) | 6 | Ninguém | não |
-PB-3 Lista de animes favoritos  | Criar NavBar com links para as páginas | [#54](https://github.com/ES2-UFPI/AnimL/issues/54) | 5 | Gabriel| não |
-PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | [#31](https://github.com/ES2-UFPI/AnimL/issues/31) | 7 | Ninguém | não |
-PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | [#29](https://github.com/ES2-UFPI/AnimL/issues/29) | 6 | Ninguém | não |
-PB-3 Calendário  | Estilização do Calendário  | [#58](https://github.com/ES2-UFPI/AnimL/issues/58) | 7 | Ninguém | ** |
+PB-3 Lista de animes favoritos | Criar botão remover anime/front-end | [#11](https://github.com/ES2-UFPI/AnimL/issues/11) | 4 | Epaminodas | Sim |
+PB-3 Lista de animes favoritos  | Fazer o botão Adicionar anime funcionar | [#53](https://github.com/ES2-UFPI/AnimL/issues/53) | 5 | João Matheus | Sim |
+PB-3 Lista de animes favoritos  | Fazer o botão remover anime funcionar | [#56](https://github.com/ES2-UFPI/AnimL/issues/56) | 5 | Epaminodas | Sim |
+PB-3 Lista de animes favoritos  | Estilização da lista de favoritos | [#57](https://github.com/ES2-UFPI/AnimL/issues/57) | 6 | Fernando | Sim |
+PB-3 Lista de animes favoritos  | Criar NavBar com links para as páginas | [#54](https://github.com/ES2-UFPI/AnimL/issues/54) | 5 | Gabriel| Não |
+PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | [#31](https://github.com/ES2-UFPI/AnimL/issues/31) | 7 | Epaminodas | Sim |
+PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | [#29](https://github.com/ES2-UFPI/AnimL/issues/29) | 6 | Epaminodas/Fernando | Sim |
+PB-3 Calendário  | Estilização do Calendário  | [#58](https://github.com/ES2-UFPI/AnimL/issues/58) | 7 | Epaminodas | Sim |
 PB-3 Calendário  | Colocar mais informações na página de informações do anime  | [#55](https://github.com/ES2-UFPI/AnimL/issues/55) | 5 | Gabriel| não
-PB-7 Notificação  | Notificar no email quando lançar novo episodio  | [#]() | 7 | Ninguem | não    |
+PB-7 Notificação  | Notificar no email quando lançar novo episodio  | [#68](https://github.com/ES2-UFPI/AnimL/issues/68) | 7 | Ninguem | Não    |
 
 
 
@@ -185,10 +185,10 @@ PB-7 Notificação  | Notificar no email quando lançar novo episodio  | [#]() |
 
 Membro | Desempenho | Avaliação
 ------ | ------ | ------ |
-Epaminodas | Realizou todas as atividades previstas e ajudou no desenvolvimento dos testes | 1.5
-Fernando | Realizou todas as atividades previstas | 1.1
-Gabriel | Teve muita dificuldade em executar as tarefas e ficou devendo algumas delas | 0.5
-João Matheus | Realizou algumas atividades e corrigiu um bug importante | 0.9 
+Epaminodas | Realizou mais do que as atividades previstas e ajudou no desenvolvimento dos testes. | 1.5
+Fernando | Realizou todas as atividades previstas. | 1.1
+Gabriel | Teve muita dificuldade em executar as tarefas e ficou devendo algumas delas. | 0.5
+João Matheus | Realizou algumas atividades e ajudou com alguns bugs. | 0.9 
 
 # Sprint Review
 ## Planejado
