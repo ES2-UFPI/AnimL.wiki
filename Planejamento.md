@@ -199,3 +199,10 @@ João Matheus | Realizou algumas atividades e ajudou com alguns bugs. | 0.9
 ## Implementado
 - Lista de animes favoritos
 - Calendário com datas de lançamentos de episódios 
+
+# Sprint Retrospective 
+## Problemas
+- Problemas com o deploy da aplicação e com o CI.
+
+## Ações 
+- Realizar um estudo sobre integração contínua e GitHub Pages.
