@@ -43,6 +43,6 @@ describe("Home Page", () => {
 
 ![exemplo](https://media.discordapp.net/attachments/890208674704941070/913137678688591892/code.png?width=535&height=427)
 
-### Testando conteédo da página de favoritos.
+### Testando conteúdo da página de favoritos.
 
 ![exemplo2](https://cdn.discordapp.com/attachments/890208674704941070/913140421771804722/code.png)
