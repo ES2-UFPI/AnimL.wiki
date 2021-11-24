@@ -192,11 +192,10 @@ João Matheus | Realizou algumas atividades e ajudou com alguns bugs. | 0.9
 
 # Sprint Review
 ## Planejado
-- 
-- 
-- 
+- Lista de animes favoritos
+- Calendário com datas de lançamentos de episódios 
+- Aviso de episódios novo por email
 
 ## Implementado
-- 
-- 
-- 
+- Lista de animes favoritos
+- Calendário com datas de lançamentos de episódios 
