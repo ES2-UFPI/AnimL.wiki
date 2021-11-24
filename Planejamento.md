@@ -176,7 +176,7 @@ PB-3 Lista de animes favoritos  | Criar NavBar com links para as páginas | [#54
 PB-16 Calendário  | Retornar lista de lançamentos semanais/back-end | [#31](https://github.com/ES2-UFPI/AnimL/issues/31) | 7 | Epaminodas | Sim |
 PB-4 Calendário  | Consumir API de lançamentos semanais/front-end | [#29](https://github.com/ES2-UFPI/AnimL/issues/29) | 6 | Epaminodas/Fernando | Sim |
 PB-3 Calendário  | Estilização do Calendário  | [#58](https://github.com/ES2-UFPI/AnimL/issues/58) | 7 | Epaminodas | Sim |
-PB-3 Calendário  | Colocar mais informações na página de informações do anime  | [#55](https://github.com/ES2-UFPI/AnimL/issues/55) | 5 | Gabriel| não
+PB-3 Calendário  | Colocar mais informações na página de informações do anime  | [#55](https://github.com/ES2-UFPI/AnimL/issues/55) | 5 | Gabriel| Não
 PB-7 Notificação  | Notificar no email quando lançar novo episodio  | [#68](https://github.com/ES2-UFPI/AnimL/issues/68) | 7 | Ninguem | Não    |
 
 
