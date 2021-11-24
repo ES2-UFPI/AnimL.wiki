@@ -185,7 +185,7 @@ PB-7 Notificação  | Notificar no email quando lançar novo episodio  | [#]() |
 
 Membro | Desempenho | Avaliação
 ------ | ------ | ------ |
-Epaminodas |  | 
+Epaminodas |  | 1.5
 Fernando |  | 
 Gabriel |  | 
 João Matheus |  | 
