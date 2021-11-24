@@ -4,7 +4,7 @@
  Configurando testes Não há servidores, drivers ou quaisquer outras dependências para instalar ou configurar.
 
 #  Setting up tests
-## Install Cypress via npm:
+## Install Cypress via yarn:
 
 ```bash
   yarn init
