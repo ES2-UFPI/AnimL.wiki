@@ -227,7 +227,7 @@ Desenvolvedor e Avaliador | Gabriel
 
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
-PB-8 Criar Perfil | Criar back end para perfil de usuário | [#73](https://github.com/ES2-UFPI/AnimL/issues/11) | 6 | Gabriel| Sim |
+PB-8 Criar Perfil | Criar back end para perfil de usuário | [#73](https://github.com/ES2-UFPI/AnimL/issues/73) | 6 | Gabriel| Sim |
 
 
 
