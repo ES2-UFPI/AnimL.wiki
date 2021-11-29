@@ -213,8 +213,8 @@ João Matheus | Realizou algumas atividades e ajudou com alguns bugs. | 0.9
 Descrição | Valor
 --------- | ------
 Data Inicio | 25/11/2021
-Data de término | Em andamento
-Total de pontos | 6  
+Data de término | 29/11/2021
+Total de pontos | 11  
 Duração | 0
 Líder | Gabriel Soares
 
@@ -228,6 +228,7 @@ Desenvolvedor e Avaliador | Gabriel
 Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
 --------- | ------ | ------ | ------ | ------ | ------ |
 PB-8 Criar Perfil | Criar back end para perfil de usuário | [#73](https://github.com/ES2-UFPI/AnimL/issues/73) | 6 | Gabriel| Sim |
+PB-8 Criar Perfil | Criar frontend para perfil de usuário | [#75](https://github.com/ES2-UFPI/AnimL/issues/75) | 5 | Gabriel| Sim |
 
 
 
@@ -241,13 +242,15 @@ Gabriel Soares | Realizou tudo planejado. | 1.0
 # Sprint Review
 ## Planejado
 - Criar back end para o perfil do usuário
+- Criar front end para cadastro e login do usuário
 
 ## Implementado
 - Criado o back end para o perfil de usuário
+- Criar front end para cadastro e login do usuário
 
 # Sprint Retrospective 
 ## Problemas
-- Nenhum
+- Alguns problemas com relação aos testes
 
 ## Ações 
 - Nenhuma
