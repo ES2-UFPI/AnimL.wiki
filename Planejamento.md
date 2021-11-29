@@ -212,9 +212,9 @@ João Matheus | Realizou algumas atividades e ajudou com alguns bugs. | 0.9
 ## Informação do Sprint
 Descrição | Valor
 --------- | ------
-Data Inicio | 10/11/2021
+Data Inicio | 25/11/2021
 Data de término | Em andamento
-Total de pontos | 50  
+Total de pontos | 6  
 Duração | 0
 Líder | Gabriel Soares
 
