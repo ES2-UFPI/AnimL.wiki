@@ -206,3 +206,48 @@ João Matheus | Realizou algumas atividades e ajudou com alguns bugs. | 0.9
 
 ## Ações 
 - Realizar um estudo sobre integração contínua e GitHub Pages.
+
+# 4º Iteração
+
+## Informação do Sprint
+Descrição | Valor
+--------- | ------
+Data Inicio | 10/11/2021
+Data de término | Em andamento
+Total de pontos | 50  
+Duração | 0
+Líder | Gabriel Soares
+
+
+Papel | Nome
+--------- | ------
+Desenvolvedor e Avaliador | Gabriel
+
+## História planejada do Sprint
+
+Backlog item | Atividade | Issues | Pontos | Responsável | finalizada
+--------- | ------ | ------ | ------ | ------ | ------ |
+PB-8 Peril | Criar back end para perfil de usuário | [#73](https://github.com/ES2-UFPI/AnimL/issues/11) | 4 | gabriel| Sim |
+
+
+
+## Avaliação de desempenho
+
+Membro | Desempenho | Avaliação
+------ | ------ | ------ |
+Gabriel Soares | Realizou tudo planejado. | 1.0
+
+
+# Sprint Review
+## Planejado
+- Criar back end para o perfil do usuário
+
+## Implementado
+- Criado o back end para o perfil de usuário
+
+# Sprint Retrospective 
+## Problemas
+- Nenhum
+
+## Ações 
+- Nenhuma
